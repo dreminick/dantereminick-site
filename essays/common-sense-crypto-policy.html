@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>In Defense of Common Sense Crypto Policy · Dante Reminick</title>
+<meta name="description" content="Thomas Paine made the case for common sense in 1776. Crypto policy needs the same treatment.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dantereminick.com/essays/common-sense-crypto-policy">
+<link rel="canonical" href="https://dantereminick.com/essays/common-sense-crypto-policy">
+<meta property="og:title" content="In Defense of Common Sense Crypto Policy">
+<meta property="og:description" content="Thomas Paine made the case for common sense in 1776. Crypto policy needs the same treatment.">
+<meta property="og:image" content="https://pbs.twimg.com/media/G-oUu0_WwAAhohq?format=jpg&name=medium">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@DanteReminick">
+<meta name="twitter:title" content="In Defense of Common Sense Crypto Policy">
+<meta name="twitter:description" content="Thomas Paine made the case for common sense in 1776. Crypto policy needs the same treatment.">
+<meta name="twitter:image" content="https://pbs.twimg.com/media/G-oUu0_WwAAhohq?format=jpg&name=medium">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE a serious long read with a pulse: newspaper explainer, written to be argued about on X
+   IDEA a bank's own record: a clay-tablet ledger running 10,000 years, ending in a stone bank facade
+   PICTURE the 10,000-year band where the leaps crowd the right edge; the three-column facade that fills as you read
+   COLOUR stone #e7e4df bands, near-black ink, clay brick #c8371e for the point that matters, white reading ground
+   TYPE Instrument Sans 800 display + Instrument Sans 400 text
+   LAYOUT laptop: title over full-width band, then a 660px column with figures breaking wide and a sticky facade beside the pillars; phone: title, band, text, slim sticky pillar bar */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#141210);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#3d3c39,#a8a6a2);--stone:light-dark(#efeee9,#1a1a1a);--line:light-dark(#e2e0db,#333333);--brick:light-dark(#1f4fd1,#7d9bff);--col:light-dark(#dedcd6,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.66 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.stone{background:var(--stone)}
+.in{max-width:1180px;margin:0 auto}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brick);z-index:30}
+h1{font-size:clamp(44px,8vw,92px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+.dek{font-size:clamp(19px,2.4vw,26px);line-height:1.3;margin:0 0 22px;max-width:40ch;text-wrap:balance}
+.dek span{color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.fig{position:relative;min-height:184px;margin-top:30px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:500 14px "Instrument Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--stone);stroke-width:4px}
+svg text.hot{fill:var(--brick);font-weight:700}
+.legs{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:6px 28px;font-size:15px}
+.legs li{display:flex;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.legs b{flex:none;width:6.4em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legs li.r b{color:var(--brick)}
+article{max-width:660px;margin:0 auto}
+article p{margin:0 0 1.15em}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:1.6em 0 .6em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:1.6em 0 .5em;display:flex;gap:12px;align-items:baseline}
+h3 i{font-style:normal;color:var(--brick);font-weight:800}
+.anch{opacity:0;font-size:15px;color:var(--soft);text-decoration:none;border:0;background:none;cursor:pointer;padding:0 4px}
+h2:hover .anch,h3:hover .anch,.anch:focus-visible{opacity:1}
+.lead::first-letter{float:left;font-size:4.4em;line-height:.82;font-weight:800;margin:.08em .1em 0 0;color:var(--brick)}
+blockquote{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--brick)}
+blockquote p{font-size:clamp(22px,3vw,28px);line-height:1.25;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.tw{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.tw:hover{border-color:var(--ink)}
+.tw svg{width:14px;height:14px;fill:currentColor}
+.wide{max-width:1000px;margin:2.2em auto;padding:clamp(18px,3vw,32px);background:var(--stone);border-radius:6px}
+.wide h4{margin:0 0 4px;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.wide .sub{margin:0 0 18px;color:var(--soft);font-size:15px}
+.src{font-size:13px;color:var(--soft);margin:14px 0 0}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.trk{height:22px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--ink);width:var(--w);transition:width 1s ease}
+.row.r .fill{background:var(--brick)}
+.row b{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;min-width:4.5em}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.strip div{padding:14px 12px;border-left:1px solid var(--line)}
+.strip div:first-child{border-left:0}
+.strip b{display:block;font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.strip span{font-size:14px;color:var(--soft)}
+.strip div:last-child b{color:var(--brick)}
+.pil{display:grid;gap:40px}
+@media(min-width:1000px){.pil{grid-template-columns:minmax(0,660px) minmax(0,380px);justify-content:center}.pil article{margin:0}.side{position:sticky;top:84px;align-self:start}}
+.facade svg{width:100%;height:auto;display:block}
+.facade .c{fill:var(--col);transition:fill .5s}
+.facade .c.on{fill:var(--brick)}
+.facade .stone2{fill:var(--ink)}
+.plab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:15px;font-weight:700;margin-top:8px}
+.plab span{color:var(--soft);transition:color .4s}
+.plab span.on{color:var(--brick)}
+#pchip{position:sticky;top:3px;z-index:20;display:none;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;font-weight:700;gap:6px;justify-content:center}
+#pchip span{padding:4px 12px;border-radius:999px;color:var(--soft)}
+#pchip span.on{background:var(--brick);color:#fff}
+@media(max-width:999px){#pchip{display:flex}.side{display:none}}
+.facade.top{display:none;max-width:420px;margin:0 auto 10px}
+@media(max-width:999px){.facade.top{display:block}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three h5{margin:0 0 8px;font-size:15px;color:var(--soft);font-weight:700}
+.stat{border-top:1px solid var(--line);padding:8px 0}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft);display:block;line-height:1.35}
+.stack3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.lyr{display:grid;gap:6px}
+.lyr div{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px;font-size:14px;font-weight:600;text-align:center}
+.arw{display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:14px;text-align:center;gap:6px}
+.arw .ln{flex:1;width:4px;background:var(--brick);border-radius:2px;position:relative;min-height:60px}
+.arw b{font-size:16px}
+.arw span{color:var(--soft);line-height:1.3}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+.calc output{display:block;font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--brick);background:transparent}
+.cmp{display:grid;gap:8px;font-size:15px}
+.cmp div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px}
+.cmp b{white-space:nowrap}
+.end{border-top:1px solid var(--line);margin-top:2.4em;padding-top:28px}
+.end p{font-size:19px;font-weight:600;margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#sel{position:absolute;z-index:40;display:none;transform:translate(-50%,-100%);margin-top:-10px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;min-height:40px;padding:0 14px;font:600 14px "Instrument Sans",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgb(0 0 0/.2)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100% - 32px)}
+#toast.show{opacity:1}
+.hint{font-size:14px;color:var(--soft);margin-top:14px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:640px){body{font-size:17px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.three{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row .trk{grid-column:1/-1;grid-row:2}.stack3{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px}.lyr div{font-size:13px;padding:8px 4px}}
+@media(prefers-reduced-motion:reduce){.fill,.facade .c{transition:none}}
+h1,h2,.dek,blockquote p,.strip b,.stat b,.calc output{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.015em}
+h1{font-weight:300;font-size:clamp(52px,8.4vw,104px)}h2{font-weight:400;font-size:clamp(34px,4.6vw,52px)}.dek{font-style:italic;font-size:clamp(22px,2.6vw,30px)}blockquote p{font-weight:500;font-size:clamp(26px,3.2vw,34px)}.strip b,.stat b{font-weight:500}.calc output{font-weight:400}.lead::first-letter{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+figure.img{margin:34px 0}figure.img img{display:block;width:100%;height:auto;border-radius:6px}
+main ul{padding-left:1.2em;margin:0 0 1.2em}main li{margin:.45em 0}
+.meta .date{color:var(--soft)}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a id="home" href="../essays.html" style="position:absolute;top:14px;left:max(5vw,16px);z-index:5;font:400 15px 'Instrument Sans',sans-serif;text-decoration:none;color:var(--ink)">← Essays</a>
+
+<header class="band stone" id="top" style="padding-top:64px">
+  <div class="in">
+    <h1>In Defense of Common Sense Crypto Policy</h1>
+    <p class="dek">Thomas Paine made the case for common sense in 1776. Crypto policy needs the same treatment.</p>
+    <div class="meta">
+      <span>By <b><a href="https://x.com/DanteReminick">Dante Reminick</a></b></span>
+      <span class="date">Feb 1, 2026</span>
+      <span id="rt">10 min read</span>
+      <a class="btn" id="shareTop" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+      <button class="btn ghost" data-copy="">Copy link</button>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+<article>
+<p class="lead">Leading up to the American Revolution, Thomas Paine wrote a monumentally influential pamphlet titled <b>Common Sense</b> to convince citizens that independence was necessary for the good of all Americans.</p>
+<p>On the 250th anniversary of the United States, I write with the same intention: to convince citizens that common-sense crypto policy is necessary for the good of all Americans.</p>
+<p>It does not matter whether you are a carpenter or a politician, an immigrant or a tenth-generation American. If you care about America and its citizens, please read this article and <a href="https://www.standwithcrypto.org/" target="_blank" rel="noopener">take action.</a></p>
+<p>This article serves as a high-level overview of how the technology of cryptocurrency works, its benefits, and how policy surrounding this technology will impact the average American.</p>
+<p>So, as Paine wrote, “In the following pages I offer nothing more than simple facts, plain arguments, and common sense.”</p>
+</article>
+
+<article>
+<h2 id="what-is-crypto-currency-what-is-a-stable">What is Crypto Currency &amp; What is a Stablecoin? <button class="anch" data-copy="what-is-crypto-currency-what-is-a-stable" aria-label="Copy link to section">#</button></h2>
+<p>A cryptocurrency is a digital token that exists across one or many decentralized ledgers. That is a fancy way of saying that it’s a digitally native representation of value. Sometimes these tokens are volatile in price, and other times they are purposely stable.</p>
+<p><b>A stablecoin is a form of cryptocurrency that is backed by, and thus pegged to, a fiat currency</b>. For our sake, we will talk about stablecoins backed by the U.S. dollar. Dollar stablecoins make up &gt;95% of the stablecoin market, which is valued at around $300b today.</p>
+<p>In today’s financial world, a series of private banks, clearing houses, sovereign departments, and financial infrastructure providers keep track of where money is, how it moves, and who owes money to whom.</p>
+<p>Cryptocurrencies and stablecoins operate on top of blockchains, which use a <b>decentralized digital ledger</b> to keep track of where money is, how it moves, and who owes money to whom.</p>
+<p>Sending money is much harder than sending an email. You can send an email to anyone in the world, regardless of where they live, what computer they use, what email provider they work with, or what time of day it is. <b>The same cannot be said for sending money.</b></p>
+<p>Especially when trying to interact with foreign financial institutions, moving money is often a long and expensive process that depends largely on geographic jurisdictions, affiliated financial institutions, currency pairs, etc.</p>
+<p>Stablecoins are designed to minimize the number of intermediaries required for a transaction to process and settle. As a result, stablecoins often provide a cheaper, faster, and freer means of using your hard-earned money.</p>
+<p>Most of the focus of American crypto policy has been on stablecoins and their use cases as a payment and savings mechanism.</p>
+<p>To form opinions on common-sense crypto policy, it’s necessary to understand the impact that this technology has in the real world.</p>
+</article>
+
+<article>
+<h2 id="crypto-s-impact-on-americans">Crypto’s Impact on Americans <button class="anch" data-copy="crypto-s-impact-on-americans" aria-label="Copy link to section">#</button></h2>
+<p><b>Impact on Consumer Savings:</b></p>
+<p>Stablecoins offer Americans the ability to earn more money from their savings. Stablecoins maintain their $1 peg by being backed by reserves of cash, short-term treasury bills, and other reserve assets.</p>
+<p>These treasury bills provide yield to those who hold them. Oftentimes, the issuer of the stablecoin will pass this yield along to the holders of these stablecoins as a form of reward for holding the stablecoin. This yield can be much larger than the yield you receive from your bank today.</p>
+<p>For example, the National Deposit Rates from the FDIC:</p>
+<ul><li>Savings = 0.39%</li><li>Checking = 0.07%</li><li>MM = 0.58%!</li></ul>
+<p>Meanwhile, Treasury Bills yield 3.89% (from 12/25).</p>
+<p>Normally, that spread of 3.82% covers banks’ operating costs, loan reserves, and profit margins. <b>Stablecoins, with lower overhead and different risk profiles, can pass more of that yield directly to holders.</b></p>
+<p>Whether or not affiliates of stablecoin issuers are allowed to provide yield to consumers is at the crux of deliberations surrounding the GENIUS Act. Stablecoin opponents argue that allowing stablecoin issuers and their affiliates to provide yield to consumers will cause a deposit flight from banks and limit their ability to lend.</p>
+<p>However, the argument that banks will see mass deposit flights has been refuted time and time again by studies by Cornell, Charles River Associates, and more. These studies show that yield-bearing stablecoins <b>do not impact</b> banking deposits or liquidity at expected yield rates.</p>
+<p>The reality is that banks are sitting on trillions of dollars in reserves, and most stablecoin growth has come from outside the domestic banking system (meaning that the dollars contributing to stablecoin growth are not the same dollars sitting in your community bank). The implications of foreign access to the dollar will be discussed in the following section.</p>
+<p>It is also important to note that current policy proposals under the GENIUS Act allow banks to hold and even issue their own stablecoins to their consumers. <b>Bankers should view stablecoins and their yield as a tool to deliver more value to consumers, engage new markets, and improve their product offering.</b></p>
+<p>Of course, these benefits require proper safeguards. Unregulated platforms have failed consumers in the past, but the GENIUS Act’s reserve requirements, licensing standards, and custody protections exist to ensure that doesn’t happen again. The bill is designed to create a foundation where innovation and consumer protection work together, not against each other.</p>
+<p><b>Impact on the American Economy:</b></p>
+<p>Dollar-backed stablecoins are primarily debt instruments. This means that they maintain their peg to the dollar by being backed by short-term government debt instruments, like Treasury Bills. The regulations surrounding the specific type of debt and backing are carefully outlined in the GENIUS Act, which is currently being deliberated in the Senate.</p>
+<p>Whether it’s an importer in Argentina using stablecoins for cross-border payments, an American hedge fund parking idle capital, or a family in Nigeria buying groceries, every new stablecoin created translates into additional purchases of U.S. government debt by the issuer.</p>
+<p>Buying U.S. Treasury bills helps fund the federal government at low cost, keeping borrowing rates down and supporting public investments like infrastructure, defense, and social programs. It also strengthens financial stability by providing a safe, liquid asset that underpins banks, money markets, and the broader domestic economy.</p>
+<p>Stablecoins were designed to increase the velocity of money by providing a faster, cheaper, and more efficient way to settle payments globally. Dollar-backed stablecoins reduce the cost and complexity of cross-border payments. Transactions that once took days and multiple intermediaries can now settle in seconds, allowing U.S. businesses to move money faster, manage cash flow more efficiently, and trade with partners in markets where traditional banking is slow or unreliable. That efficiency directly boosts trade volume and lowers operating costs for American companies.</p>
+<p>Just as importantly, stablecoins expand global access to the U.S. dollar. Small exporters, importers, and suppliers around the world can transact in dollars without needing a U.S. bank account, pulling more global commerce into dollar-denominated rails. More trade conducted in digital dollars means more demand for U.S. financial infrastructure (and more economic activity flowing back to the United States).</p>
+<p>Stablecoins are like a digital, more versatile version of the petrodollar: they embed the U.S. dollar into global trade across everything from commodities to consumer goods. When international commerce is priced and settled in dollars, foreign businesses and governments naturally hold dollar assets, strengthening the dollar’s status as the world’s reserve currency. However, unlike the petrodollar, this dollar preference is driven by organic market demand, not military agreements.</p>
+<p>This global demand has concrete benefits at home. Increased demand for dollars and U.S. Treasuries lowers government borrowing costs, supports financial stability, and helps keep interest rates lower for American consumers and businesses. If you want the American economy to succeed, you must support dollar-backed stablecoins at home and abroad. In other words, the ability for domestic and foreign organizations to access stablecoins directly contributes to the growth and sustainability of the American economy.</p>
+<p><b>Impact on National Security:</b></p>
+<p>A nation’s power has historically stemmed from its ability to raise a superior military force to overwhelm and outmaneuver its enemies. Foreign strength and domestic security have been the result of wars and destruction.</p>
+<p>Today, global power comes from a country’s economic potency. Enemies of American ideals constantly attempt to undermine the U.S. dollar and hope to remove the dollar as the world’s reserve currency.</p>
+<p>Stablecoins are currently America’s most powerful weapon in strengthening the power of the U.S. dollar globally for two primary reasons:</p>
+<p><b>1. Stablecoins increase dollar dependence:</b> Stablecoins allow anyone in the world to buy and hold dollars easily. Tether, the largest stablecoin issue has more than 500 million people holding digital dollars around the world. The more dollars that the world holds, the more reliant they are on the dollar and the United States, which strengthens our economic capabilities around the world.</p>
+<p><b>2. Stablecoins fund national defense:</b> As previously mentioned, stablecoins are largely debt products. Issuers buy short-term treasury bills (government debt) to back stablecoins. In fact, stablecoin issuers now hold more than $100b in treasury bills - more than most major nations. This debt provides the United States government with the ability to fund national defense projects as well as other critical initiatives. The more stablecoins there are, the more money our government has to protect America and its interests.</p>
+<p>Opponents of stablecoins like to say that stablecoins are a criminal’s best friend for laundering money and skirting restrictions.</p>
+<p>Nothing could be further from the truth.</p>
+<p>Let’s examine the facts. $2-5 trillion is laundered each year in fiat. The most common form of laundered money is cash. While stablecoins are decentralized and can be sent from one wallet to another, stablecoin minting (creation) is strictly controlled and monitored by the issuer in accordance with local and global compliance practices.</p>
+<p>In fact, most major stablecoin companies have entire divisions designed to collaborate with law enforcement agencies to prevent theft, money laundering, wire fraud, etc.</p>
+<p>The U.S. Department of the Treasury writes that “The use of virtual assets for money laundering remains far below that of fiat currency,” indicating that traditional means (cash/fiat) still dominate illicit finance, partly because blockchain transactions are inherently more transparent and subject to regulation.</p>
+<p>Stablecoins are not a vulnerability to American security - they are an extension of it. They expand global dependence on the dollar, finance U.S. government operations through Treasury-backed reserves, and offer law enforcement more visibility than cash ever could. In a world where economic infrastructure defines power, stablecoins allow the United States to project influence, fund defense, and secure its interests without military action.</p>
+</article>
+
+<article>
+<h2 id="why-does-this-matter-now">Why Does This Matter Now? <button class="anch" data-copy="why-does-this-matter-now" aria-label="Copy link to section">#</button></h2>
+<p>Stablecoin policy has become one of the most consequential regulatory debates in Washington. In July 2025, President Trump signed the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act into law, establishing the first comprehensive federal framework specifically governing stablecoins. The legislation moved swiftly through Congress with strong bipartisan support - passing the Senate 68–30 and the House 308–122 - before being enacted as a public law.</p>
+<p>The GENIUS Act creates a national licensing regime for payment stablecoin issuers, establishing reserve requirements, custody standards, and rules for foreign issuers operating in U.S. markets. Federal regulators are now engaged in the detailed rulemaking that will determine how these requirements function in practice, marking a shift from legislative headlines to technical implementation.</p>
+<p>However, an important debate has emerged over how to balance innovation with financial stability, particularly around stablecoin yields. GENIUS bans stablecoin issuers from providing yield directly to consumers but allows for ‘affiliates’ to issue ‘rewards’ to consumers. Traditional banks have raised concerns about deposit flight and regulatory arbitrage - concerns that multiple independent studies have found to be overstated at expected yield levels.</p>
+<p>Meanwhile, crypto platforms worry that overly restrictive rules would eliminate the core advantages that make stablecoins attractive to consumers and limit American competitiveness in this technology.</p>
+<p>This conflict has become entangled with the broader Digital Asset Market Clarity Act (also known as CLARITY), currently being drafted in the Senate. According to Coinbase, recent Senate drafts include provisions that would effectively “kill rewards on stablecoins” by banning any type of affiliate rewards promised in GENIUS.</p>
+<p>The clash reached a breaking point in January 2026 when Coinbase withdrew its support for the Senate’s revised CLARITY bill on the eve of committee markup, despite having previously backed the legislative effort. CEO Brian Armstrong stated he would prefer no bill to a “bad bill,” prompting the Senate Banking Committee to delay the markup and exposing deep fractures—not only between banks and crypto firms, but within the crypto industry itself and across party lines on the committee.</p>
+<p>The challenge facing Congress is whether regulations can accommodate yield-bearing stablecoins while addressing traditional banks’ stability concerns, or whether these two goals are fundamentally incompatible under current proposals. This is not a war with winners and losers. Instead, the best path forward involves traditional American banking institutions working hand in hand with upcoming crypto companies and the technology that they are pioneering.</p>
+<p>We are the UNITED States of America, and it is only by being united as incumbents and emerging players that we can drive the best interests of America forward. This starts by passing common-sense crypto policy, which enables fair access to the financial technology that will define the next 100 years of American financial and geopolitical dominance.</p>
+<p>I started with a quote by Thomas Paine, and I will end with one as well.</p>
+<p><b>He wrote: “The birthday of a new world is at hand.”</b></p>
+<p>Today, we are not referencing the birth of a new country or government, but of a new American-owned financial system that will drive our country and the world forward.</p>
+</article>
+
+<article>
+<div class="end">
+ <p>If this made you think, pass it on.</p>
+ <div class="acts">
+  <a class="btn" id="shareEnd" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+  <button class="btn ghost" data-copy="">Copy link</button>
+  <a class="btn ghost" href="https://x.com/intent/follow?screen_name=DanteReminick" target="_blank" rel="noopener">Follow @DanteReminick</a>
+ </div>
+ <p class="hint">Tip: select any sentence in the essay to post it on X.</p>
+</div>
+</article>
+</main>
+<footer class="band stone"><div class="in">In Defense of Common Sense Crypto Policy · <a href="../index.html">Dante Reminick</a> · <a href="https://x.com/DanteReminick">@DanteReminick</a></div></footer>
+<button id="sel" type="button">Post on X</button>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const SHARE_URL='https://dantereminick.com/essays/common-sense-crypto-policy';
+const HANDLE='DanteReminick';
+const base=()=>SHARE_URL||location.href.split('#')[0];
+const link=h=>base()+(h?'#'+h:'');
+const intent=(t,h)=>'https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(link(h))+'&via='+HANDLE;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)};
+
+const main="In Defense of Common Sense Crypto Policy, by Dante Reminick";
+document.getElementById('shareTop').href=intent(main);
+document.getElementById('shareEnd').href=intent(main);
+for(const b of document.querySelectorAll('blockquote')){const sec=b.closest('[id]')?.id||'';b.querySelector('.tw').href=intent('"'+b.querySelector('p').textContent.trim()+'"',sec==='pillars'?'pillars':'')}
+
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async e=>{e.preventDefault();const u=link(b.dataset.copy);try{await navigator.clipboard.writeText(u);toast('Link copied')}catch(err){toast(u)}});
+
+const words=document.querySelector('main').textContent.trim().split(/\s+/).length;
+document.getElementById('rt').textContent=Math.max(1,Math.round(words/230))+' min read';
+
+const bar=document.getElementById('bar');
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const ev=[[-8000,'Farming surplus in the Levant','Surplus','Surplus'],[-3000,'Temples take grain deposits','c. 3000 BC','Grain'],[-1754,'Code of Hammurabi sets interest','c. 1754 BC','Hammurabi'],[-600,'Lydian stater, the first standard coin','c. 600 BC','Coins'],[1150,'Genoese bill of exchange','1100s','Bills of exchange'],[1728,'Line of credit, Royal Bank of Scotland','1728',''],[1791,'Bank of the United States','1791',''],[1850,'Telegraph wires money','1800s',''],[1958,'Credit cards mailed to Fresno','1958',''],[1973,'SWIFT network','1973',''],[2025,'Instant payments and regulated stablecoins','2016–25','']];
+if(document.getElementById('legs'))document.getElementById('legs').innerHTML=ev.map(e=>'<li class="'+(e[0]>=1700?'r':'')+'"><b>'+(e[0]<0?e[2]:e[2])+'</b><span>'+e[1]+'</span></li>').join('');
+const tl=document.querySelector('#tl svg');
+const drawTL=()=>{const W=tl.clientWidth,H=tl.clientHeight,m=8,y=H*.52,nar=W<520;const X=v=>m+(v+8000)/10026*(W-2*m);
+ let s='<rect x="'+m+'" y="'+(y-2)+'" width="'+(W-2*m)+'" height="4" fill="var(--ink)"/>';
+ const tk=nar?[-8000,-4000,1]:[-8000,-6000,-4000,-2000,1];
+ for(const t of tk)s+='<text x="'+X(t)+'" y="'+(H-6)+'" text-anchor="'+(t===-8000?'start':'middle')+'" style="fill:var(--soft)">'+(t===1?'1 CE':(-t)+' BC')+'</text>';
+ s+='<text x="'+(W-m)+'" y="'+(H-6)+'" text-anchor="end" style="fill:var(--soft)">Today</text>';
+ const x0=X(1700);s+='<path d="M'+x0+' '+(y-26)+'V'+(y-34)+'H'+(W-m)+'V'+(y-26)+'" fill="none" stroke="var(--brick)" stroke-width="2"/>';
+ s+='<text class="hot" x="'+(W-m)+'" y="'+(y-44)+'" text-anchor="end">'+(nar?'6 of 11 leaps: last 300 yrs':'6 of 11 leaps in the last 300 years')+'</text>';
+ const lab=[[0,-1,'start'],[1,1,'middle'],[2,-2,'middle'],[3,1,'middle'],[4,-1,'end']];
+ for(const [i,row,an] of lab){const x=X(ev[i][0]);const ty=row<0?y+row*44+ (row===-2?0:22):y+34;const yy=row===-1?y-22:row===-2?y-66:y+32;
+  if(row===-2&&nar)continue;
+  s+='<line x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="'+(row<0?yy+6:yy-16)+'" stroke="var(--line)" stroke-width="1.5"/>';
+  s+='<text x="'+(an==='end'?x+6:an==='start'?x-6:x)+'" y="'+yy+'" text-anchor="'+an+'">'+(nar&&i===4?'Bills':ev[i][3])+'</text>'}
+ for(const e of ev){const hot=e[0]>=1700;s+='<circle cx="'+X(e[0])+'" cy="'+y+'" r="'+(hot?6:8)+'" fill="'+(hot?'var(--brick)':'var(--ink)')+'" stroke="var(--stone)" stroke-width="2.5"/>'}
+ tl.innerHTML=s};
+if(tl){const roTL=new ResizeObserver(drawTL);roTL.observe(tl);}
+
+const rows=(id,data,max,hot)=>{if(!document.getElementById(id))return;document.getElementById(id).innerHTML=data.map((d,i)=>'<div class="row'+(hot(i)?' r':'')+'"><span>'+d[0]+'</span><div class="trk"><div class="fill" style="--w:'+Math.max(.6,d[1]/max*100)+'%"></div></div><b>'+d[2]+'</b></div>').join('')};
+rows('usbanks',[['1789',3,'3'],['1800',30,'~30'],['1840',834,'834']],834,i=>i===2);
+rows('gaps',[['Coins to bill of exchange',1800,'~1,800 yrs'],['To the telegraph',700,'~700 yrs'],['To SWIFT',100,'~100 yrs'],['To instant payments',50,'~50 yrs'],['New charter to millions of customers',1,'~1 yr']],1800,i=>i===4);
+rows('count',[['1984',14000,'14,000+'],['Today',4300,'<4,300']],14000,i=>i===1);
+
+const fac='<svg viewBox="0 0 360 250" role="presentation"><polygon class="stone2" points="20,62 180,8 340,62"/><rect class="stone2" x="12" y="62" width="336" height="18"/>'+[0,1,2].map(i=>{const x=52+i*104;return '<g><rect class="stone2" x="'+(x-8)+'" y="80" width="68" height="10"/><rect class="c" data-p="'+i+'" x="'+x+'" y="90" width="52" height="118"/>'+[1,2,3].map(k=>'<rect x="'+(x+k*13-1)+'" y="94" width="2" height="110" fill="var(--bg)" opacity=".35"/>').join('')+'<rect class="stone2" x="'+(x-8)+'" y="208" width="68" height="8"/></g>'}).join('')+'<rect class="stone2" x="12" y="216" width="336" height="10"/><rect class="stone2" x="0" y="226" width="360" height="12"/></svg>';
+for(const f of document.querySelectorAll('.facade'))f.innerHTML=fac;
+const setP=p=>{for(const el of document.querySelectorAll('.facade .c,.plab span,#pchip span'))el.classList.toggle('on',+el.dataset.p===p)};
+const heads=[...document.querySelectorAll('h3[data-p]')];
+const chip=document.getElementById('pchip'),pil=document.getElementById('pillars');
+const pickP=()=>{let p=-1;for(const h of heads)if(h.getBoundingClientRect().top<innerHeight*.45)p=+h.dataset.p;const r=pil?pil.getBoundingClientRect():{top:0,bottom:0};if(chip)chip.style.visibility=r.top<innerHeight*.5&&r.bottom>120?'visible':'hidden';setP(p)};
+addEventListener('scroll',pickP,{passive:true});pickP();
+
+const amt=document.getElementById('amt');
+const calc=()=>{const v=Math.round(100*Math.pow(1000,amt.value/100)/100)*100;const f=v*.06;document.getElementById('amtv').textContent='$'+v.toLocaleString('en-US');document.getElementById('feeo').textContent='$'+Math.round(f).toLocaleString('en-US')};
+if(amt){amt.addEventListener('input',calc);calc();}
+
+const sel=document.getElementById('sel');let selText='';
+const hideSel=()=>{sel.style.display='none'};
+document.addEventListener('selectionchange',()=>{const s=getSelection();const t=s?s.toString().trim():'';if(!t||t.length<12||!s.rangeCount){hideSel();return}const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||!n.closest('main article')){hideSel();return}const r=s.getRangeAt(0).getBoundingClientRect();selText=t.length>230?t.slice(0,227)+'…':t;sel.style.left=Math.min(Math.max(r.left+r.width/2+scrollX,70),document.documentElement.clientWidth-70)+'px';sel.style.top=(r.top+scrollY)+'px';sel.style.display='block'});
+sel.addEventListener('mousedown',e=>e.preventDefault());
+sel.addEventListener('click',()=>{const a=document.createElement('a');a.href=intent('"'+selText+'"');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();hideSel()});
+
+const goHash=()=>{const h=location.hash.slice(1);if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}};
+addEventListener('hashchange',goHash);
+}
+</script>
+</body>
+</html>

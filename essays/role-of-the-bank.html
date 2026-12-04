@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Role of the Bank</title>
+<link rel="artifact-thumbnail" href="role-of-the-bank.png">
+<meta name="description" content="Banking is necessary, the banks are not. This essay explores the future of banking by examining the past. An essay by Dante Reminick.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dantereminick.com/essays/role-of-the-bank">
+<link rel="canonical" href="https://dantereminick.com/essays/role-of-the-bank">
+<meta property="og:title" content="The Role of the Bank">
+<meta property="og:description" content="Banking is necessary, the banks are not. This essay explores the future of banking by examining the past.">
+<meta property="og:image" content="https://dantereminick.com/essays/role-of-the-bank.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@DanteReminick">
+<meta name="twitter:title" content="The Role of the Bank">
+<meta name="twitter:description" content="Banking is necessary, the banks are not. This essay explores the future of banking by examining the past.">
+<meta name="twitter:image" content="https://dantereminick.com/essays/role-of-the-bank.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE a serious long read with a pulse: newspaper explainer, written to be argued about on X
+   IDEA a bank's own record: a clay-tablet ledger running 10,000 years, ending in a stone bank facade
+   PICTURE the 10,000-year band where the leaps crowd the right edge; the three-column facade that fills as you read
+   COLOUR stone #e7e4df bands, near-black ink, clay brick #c8371e for the point that matters, white reading ground
+   TYPE Instrument Sans 800 display + Instrument Sans 400 text
+   LAYOUT laptop: title over full-width band, then a 660px column with figures breaking wide and a sticky facade beside the pillars; phone: title, band, text, slim sticky pillar bar */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#141210);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#3d3c39,#a8a6a2);--stone:light-dark(#efeee9,#1a1a1a);--line:light-dark(#e2e0db,#333333);--brick:light-dark(#1f4fd1,#7d9bff);--col:light-dark(#dedcd6,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.66 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.stone{background:var(--stone)}
+.in{max-width:1180px;margin:0 auto}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brick);z-index:30}
+h1{font-size:clamp(44px,8vw,92px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+.dek{font-size:clamp(19px,2.4vw,26px);line-height:1.3;margin:0 0 22px;max-width:40ch;text-wrap:balance}
+.dek span{color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.fig{position:relative;min-height:184px;margin-top:30px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:500 14px "Instrument Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--stone);stroke-width:4px}
+svg text.hot{fill:var(--brick);font-weight:700}
+.legs{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:6px 28px;font-size:15px}
+.legs li{display:flex;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.legs b{flex:none;width:6.4em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legs li.r b{color:var(--brick)}
+article{max-width:660px;margin:0 auto}
+article p{margin:0 0 1.15em}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:1.6em 0 .6em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:1.6em 0 .5em;display:flex;gap:12px;align-items:baseline}
+h3 i{font-style:normal;color:var(--brick);font-weight:800}
+.anch{opacity:0;font-size:15px;color:var(--soft);text-decoration:none;border:0;background:none;cursor:pointer;padding:0 4px}
+h2:hover .anch,h3:hover .anch,.anch:focus-visible{opacity:1}
+.lead::first-letter{float:left;font-size:4.4em;line-height:.82;font-weight:800;margin:.08em .1em 0 0;color:var(--brick)}
+blockquote{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--brick)}
+blockquote p{font-size:clamp(22px,3vw,28px);line-height:1.25;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.tw{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.tw:hover{border-color:var(--ink)}
+.tw svg{width:14px;height:14px;fill:currentColor}
+.wide{max-width:1000px;margin:2.2em auto;padding:clamp(18px,3vw,32px);background:var(--stone);border-radius:6px}
+.wide h4{margin:0 0 4px;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.wide .sub{margin:0 0 18px;color:var(--soft);font-size:15px}
+.src{font-size:13px;color:var(--soft);margin:14px 0 0}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.trk{height:22px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--ink);width:var(--w);transition:width 1s ease}
+.row.r .fill{background:var(--brick)}
+.row b{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;min-width:4.5em}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.strip div{padding:14px 12px;border-left:1px solid var(--line)}
+.strip div:first-child{border-left:0}
+.strip b{display:block;font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.strip span{font-size:14px;color:var(--soft)}
+.strip div:last-child b{color:var(--brick)}
+.pil{display:grid;gap:40px}
+@media(min-width:1000px){.pil{grid-template-columns:minmax(0,660px) minmax(0,380px);justify-content:center}.pil article{margin:0}.side{position:sticky;top:84px;align-self:start}}
+.facade svg{width:100%;height:auto;display:block}
+.facade .c{fill:var(--col);transition:fill .5s}
+.facade .c.on{fill:var(--brick)}
+.facade .stone2{fill:var(--ink)}
+.plab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:15px;font-weight:700;margin-top:8px}
+.plab span{color:var(--soft);transition:color .4s}
+.plab span.on{color:var(--brick)}
+#pchip{position:sticky;top:3px;z-index:20;display:none;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;font-weight:700;gap:6px;justify-content:center}
+#pchip span{padding:4px 12px;border-radius:999px;color:var(--soft)}
+#pchip span.on{background:var(--brick);color:#fff}
+@media(max-width:999px){#pchip{display:flex}.side{display:none}}
+.facade.top{display:none;max-width:420px;margin:0 auto 10px}
+@media(max-width:999px){.facade.top{display:block}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three h5{margin:0 0 8px;font-size:15px;color:var(--soft);font-weight:700}
+.stat{border-top:1px solid var(--line);padding:8px 0}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft);display:block;line-height:1.35}
+.stack3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.lyr{display:grid;gap:6px}
+.lyr div{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px;font-size:14px;font-weight:600;text-align:center}
+.arw{display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:14px;text-align:center;gap:6px}
+.arw .ln{flex:1;width:4px;background:var(--brick);border-radius:2px;position:relative;min-height:60px}
+.arw b{font-size:16px}
+.arw span{color:var(--soft);line-height:1.3}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+.calc output{display:block;font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--brick);background:transparent}
+.cmp{display:grid;gap:8px;font-size:15px}
+.cmp div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px}
+.cmp b{white-space:nowrap}
+.end{border-top:1px solid var(--line);margin-top:2.4em;padding-top:28px}
+.end p{font-size:19px;font-weight:600;margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#sel{position:absolute;z-index:40;display:none;transform:translate(-50%,-100%);margin-top:-10px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;min-height:40px;padding:0 14px;font:600 14px "Instrument Sans",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgb(0 0 0/.2)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100% - 32px)}
+#toast.show{opacity:1}
+.hint{font-size:14px;color:var(--soft);margin-top:14px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:640px){body{font-size:17px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.three{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row .trk{grid-column:1/-1;grid-row:2}.stack3{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px}.lyr div{font-size:13px;padding:8px 4px}}
+@media(prefers-reduced-motion:reduce){.fill,.facade .c{transition:none}}
+h1,h2,.dek,blockquote p,.strip b,.stat b,.calc output{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.015em}
+h1{font-weight:300;font-size:clamp(52px,8.4vw,104px)}h2{font-weight:400;font-size:clamp(34px,4.6vw,52px)}.dek{font-style:italic;font-size:clamp(22px,2.6vw,30px)}blockquote p{font-weight:500;font-size:clamp(26px,3.2vw,34px)}.strip b,.stat b{font-weight:500}.calc output{font-weight:400}.lead::first-letter{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a id="home" href="../index.html" style="position:absolute;top:14px;left:max(5vw,16px);z-index:5;font:400 15px 'Instrument Sans',sans-serif;text-decoration:none;color:var(--ink)">← Dante Reminick</a>
+
+<header class="band stone" id="top" style="padding-top:64px">
+  <div class="in">
+    <h1>The Role of the Bank</h1>
+    <p class="dek">Banking is necessary, the banks are not. <span>This essay explores the future of banking by examining the past.</span></p>
+    <div class="meta">
+      <span>By <b><a href="https://x.com/DanteReminick">Dante Reminick</a></b></span>
+      <span id="rt">14 min read</span>
+      <a class="btn" id="shareTop" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+      <button class="btn ghost" data-copy="">Copy link</button>
+    </div>
+    
+    
+  </div>
+</header>
+
+<main class="band">
+<article>
+<p class="lead">There's a name to describe this phenomenon of institutional persistence: The Lindy effect. It states that the longer something has survived, the longer it is likely to keep surviving. Think of your major world religions.</p>
+<p>Banking is among the oldest organized, scaled institutions in the world. It long predates Hinduism, Judaism, Christianity, and Islam.</p>
+<p>Banking has been indispensable to the growth of civilization for thousands of years. But banks themselves? They come and go. Today's biggest banks tend to believe that their wealth makes their hold on the future inevitable. But, if history is any guide, their decline may be already upon us. To understand why, let's examine the role of the bank from the Neolithic era into the modern day.</p>
+<p>About 10,000 years ago in the Levant, humans figured out how to create an agricultural surplus. I say this nonchalantly, but the ability to plant and harvest crops in an organized fashion was the catalyst of today's world order.</p>
+<p>What could early civilizations do with a food surplus? They could try to eat their way through it – which would have been my first attempt at solving the problem. They could try to blitz barter with undiscovered foreign lands. OR ..... they could store it for future use.</p>
+<p><b>Thus, the bank was born.</b></p>
+<p>For the last five thousand years or so, the role of the bank has remained largely the same. This role rests on three pillars. Though the pillars are set in stone, the value they provide has changed dramatically throughout history.</p>
+</article>
+
+
+
+<div id="pillars">
+<article>
+<h2>The Three Pillars of Banking <button class="anch" data-copy="pillars" aria-label="Copy link to section">#</button></h2>
+
+
+<h3 id="deposits" data-p="0"><i>1</i> Protect Deposits</h3>
+<p>The first farming economies developed a social system to secure surplus crops. In early Mesopotamia, temples, palaces, and even private houses accepted deposits of grain for protection against theft. The farmer never received his own grain back, just a tablet recording what was owed, setting the precedent for all banking to follow.</p>
+<p>Eventually the form factor of deposits evolved. Standardized coinage emerged from the Anatolian kingdom of Lydia - the Lydian stater. The stater changed the deposit from a natural substance (a lump of metal or a sack of grain) into an amount of value. We will talk more about the implications of this later.</p>
+<p>Later, Greek trapezitai professionalized deposits, and Roman argentarii scaled the craft and refined the account record into ledgers that courts trusted. As we move faster through history, we see banks open deposits to the average working family and governments impose regulations to insure those deposits.</p>
+<p>Today, the vault, the ultimate symbol of depository protection, is still the canonical image that pops into people's heads when they hear the word "bank". Your bank might no longer guard your grain harvest, but its core function remains to keep your deposits safe.</p>
+
+<h3 id="lend" data-p="1"><i>2</i> Lend</h3>
+<p>While banks started with deposits, lending is what separates them from your average secure self-storage warehouse. Money lending is the closest humans have come to inventing a time machine. Lending lets us spend tomorrow's money today.</p>
+<p>Financial lending began when banks accepting surplus harvest deposits realized that money could be made in the gap between when a farmer planted their seeds and when they sold their harvest. So they lent grain to local farmers against harvests not yet reaped.</p>
+<p>Lending was so integral to early civilization that it was written into one of history's earliest legal systems. Nearly 4,000 years ago, the Code of Hammurabi set interest on grain lending at 33⅓ percent and interest on silver at 20 percent.</p>
+<p>Just as the Lydian stater and subsequent coinage changed deposits, they also radically improved lending. Loans became precise, countable amounts you could transact with faraway people you barely knew.</p>
+<p>Loans in the form of standardized coins financed Alexander's armies as they conquered the known world, and loans against future plunder played a significant role in the expansion of almost every empire since, from Julius Caesar and Christopher Columbus to generations of English Monarchs. This style of lending was often for a fixed amount and a predetermined purpose, paid out all at once, and closed out when fully repaid. We call this term credit.</p>
+<p>Then, in 1728, the Royal Bank of Scotland partnered with a local merchant to invent the line of credit. This type of credit was different. It came in the form of a limit, not an amount. It had no fixed purpose, no traditional collateral, and borrowers could use, repay, and borrow again. They paid interest only on the cash used. The line of credit solved the widespread problem of needing to pay bills before money had been collected.</p>
+<p>For more than two centuries, credit lines were mainly entrusted to business organizations. Then, in 1958, 60,000 citizens in Fresno, California, were mailed a piece of plastic that embodied that glorious line of credit. Boy, howdy! Within a decade, the rest of the banking industry got in on the credit card bonanza, building networks that maintain supremacy 60 years later. In 2024, Americans spent $3.6 trillion on their credit cards.</p>
+<p>I live in New York City; I can look out my window and stare at one of the most monumental attestations to the power of credit. Nearly every skyscraper, taxi cab, and designer purse was financed by credit. Credit, above all else, is how economies grow and banks stay alive.</p>
+
+<h3 id="move" data-p="2"><i>3</i> Move Money</h3>
+<p>Money movement came last. Early farmers deposited grain with their local temple. Because trade rarely reached beyond the next village, there was nowhere for it to go.</p>
+<p>When multi-kingdom trade did emerge, standardized coinage made value easier to carry and trust. Soon every city had its own coinage, and banks were providing what we know today as FX brokerage services, swapping one coin for another.</p>
+<p>As useful as coins might have been for accounting purposes, merchants still had to lug them across thousands of miles of terrible terrain smothered with bandits. Or convey them across vast, tempestuous oceans also smothered with bandits. This was not fun, safe, or efficient.</p>
+<p>In response, banking networks devised the bill of exchange. In the 12th century, Genoese bankers eliminated the need to carry money at all. Merchants they dealt with were given a slip of paper that, when presented at a branch of a family banking house, could be redeemed for local currency. Soon these banking houses had branches all along the world's rapidly expanding trade routes.</p>
+<p>Thus developed the modern correspondent banking system in which banks hold accounts with each other in foreign cities. In homage to the Italian progenitors of international banking, we still call these accounts "nostro" and "vostro" accounts - Italian for "ours" and "yours." For now, the majority of the world's cross-border payments still flow through multiple accounts within the correspondent banking system.</p>
+<p>The telegraph made bills of exchange nearly instant, which is why we still "wire" money today. In 1973, major international banks built the SWIFT network to standardize the process. Today, SWIFT connects more than 11,000 financial institutions and carries more than 15 billion messages per year.</p>
+<p>The internet and smartphones changed how we ask our banks to move money. Many central banks have built out instant online domestic payment systems such as India's UPI, Brazil's Pix, and America's FedNow.</p>
+<p>Grain became coins, coins became paper, and paper became messages. Each leap represents the desire for money that moves further, faster, and cheaper.</p>
+</article>
+
+</div>
+
+<article>
+<h2 id="progress">The Role of a Bank in Human Progress <button class="anch" data-copy="progress" aria-label="Copy link to section">#</button></h2>
+<p>When civilizations began to trade, early bankers assayed and exchanged metals so that merchants could trust the payment without weighing and testing it themselves on every deal.</p>
+<p>When nation-states needed capital to fund endless wars and land purchases, merchant banking families like the Rothschilds and Barings built bond markets that let governments borrow across borders so that a country's ambitions were no longer capped by its own treasury.</p>
+<p>Here's a perfect example of how the growth of a nation's banking system enabled the survival and growth of a nation. In the 1780s, the newly formed United States of America was flat broke from its independence struggle. Between the federal government and the states, the country owed roughly 40 percent of its GDP, and the national government had little power to levy taxes. The entire "banking system" consisted of three banks, one each in Philadelphia, New York, and Boston. Soldiers needed to be paid, critical infrastructure needed to be built, and trade needed to continue.</p>
+<p>To fix this mess, Alexander Hamilton was appointed the first Treasury Secretary in 1789. Within two years, Hamilton restructured the state and federal debts into federal bonds that paid interest quarterly in hard money. He architected the dollar and convinced Congress to charter the Bank of the United States. The states followed his lead, chartering about 30 banks by 1800. By 1840, there were 834.</p>
+</article>
+
+<article>
+<p>As steamboats, textile mills, and railroads arrived to kick off the American industrial boom, the banks were there to accept deposits, lend, and move money. Almost every large-scale industrial endeavor during that period relied on the new American banking system. The Erie Canal alone cost $7 million, money that New York could only raise by selling bonds to banks and investors. By the end of the 1800s, the bankrupt United States had become the largest economy on earth. Most people learn about the Industrial Revolution, but fail to recognize the banking revolution that made it possible.</p>
+<p>Banking also democratized the financial system, helping to create the modern middle class. When ordinary workers started earning steady wages, savings banks opened their doors to people who had never had an account, so that working families could build savings instead of hiding cash under the mattress.</p>
+<p>However, it's important to acknowledge that it is the act of banking, not the bank itself, that is critical to society. In 1970, a pay dispute shut down every major bank in Ireland for more than six months. Deposits were frozen, lending stopped, and nobody knew when the doors would reopen.</p>
+<p>The Irish turned to the country's most revered institution: the pub. Since no check could clear, people stopped trying to cash them and started spending them instead, passing the same slip of paper to the grocer, pub owner, and mechanic. Pub owners knew exactly which regulars were good for their money, and so they became the credit bureau, deciding whose paper to accept and hold and whose paper to refuse. Deposits, lending, and money movement – banking without the bank.</p>
+<p>Think of banking like a utility. Money is the electricity that powers civilizations, and banking is the energy grid. Capital lights our streets, keeps our hospitals running, and fuels our factories. The banking system stores the charge, routes it to wherever it's needed, and ensures there is enough energy to power whatever system may come next.</p>
+<p>People have always needed to store value, borrow against the future, and move the value to someone else. We've rewired the grid to meet those needs many times, from grain measures to clay tablets to ledgers and then servers in the cloud. Since the first agricultural economies, we've never gone without banking, and we never will because these needs are as enduring and cohesive as society itself.</p>
+
+<h2 id="changing">Is the Role of a Bank Changing? <button class="anch" data-copy="changing" aria-label="Copy link to section">#</button></h2>
+<p>The short answer? No. The three pillars that make up the role of a bank are eternal.</p>
+<p>If you look at the numbers, banks are actually making record profits. Globally, they earned $1.3 trillion in 2025, the most ever. However, the world around the banks is changing faster than it ever has before, and the banking goliaths are in danger.</p>
+<p>I've spent much of this article praising banks for their innovation, ambition, and endurance, but the reality is that most large banking establishments today are lethargic, complacent, Luddite senior citizens.</p>
+<p>The industry's most significant technological innovations, like SWIFT and the modern credit card, are more than half a century old, and many of the largest banks still have their tech stack running on a programming language built before man set foot on the moon. Their leadership is so risk-averse, and the technical debt so heavy, that there is little sign that traditional banks will begin to innovate from within any time soon.</p>
+<p>The sharks have begun to circle. Financial companies without bank charters have rapidly entered the market to deliver the value that the banks themselves were too lazy and conservative to execute. Private companies focused on each pillar of the banking stack (wealth protection, lending, and money movement) are rapidly eating market share from underneath the top banks.</p>
+</article>
+
+<article>
+<p>An account at a traditional banking institution is no longer the only place to store and earn interest on cash. Money market funds now hold a record of about $8 trillion in value - more than double their 2019 levels. Digital 'neobanks' are stealing global customers at record levels. <a href="https://x.com/revolut">Revolut</a> serves 70 million people, added 16 million customers in 2025 alone, and owns the majority market share in many countries. They are now worth more than BNY or Barclays. <a href="https://x.com/erebor">Erebor</a> just set the record for the fastest bank ever to hit $7b in deposits - they did so only 7 months after opening for business. These folks are chartered already, but there are also a slew of nonchartered "banking services companies" that are using innovative new sponsor banks to leech deposits from larger incumbents. Honorable mentions here include: <a href="https://x.com/flexsuperapp">Flex</a>, <a href="https://x.com/altitude">Altitude</a>, <a href="https://x.com/slashapp">Slash</a>, and <a href="https://x.com/ether_fi">ether.fi</a>.</p>
+<p>Lending, the engine that powers $13.7 trillion outstanding U.S. bank loans, is also starting to be attacked. Private credit funds like Apollo and Blackstone have helped to grow the U.S. private credit market from $500 billion to $1.3 trillion in just five years. On the consumer side, fintechs like <a href="https://x.com/Klarna">Klarna</a>, <a href="https://x.com/Affirm">Affirm</a>, and <a href="https://x.com/Upstart">Upstart</a> are each eating away at the lending stack of banks. <a href="https://x.com/aave">Aave</a>, a decentralized lending protocol with no bankers and no branches, has issued more than $1 trillion in loans to date. Lending is the one pillar that neobanks have only begun to challenge, but given how fast they've grown elsewhere, it's only a matter of time before they begin to take serious market share.</p>
+<p>Money movement might be the most exposed pillar of them all. If you use the banking system to send money abroad today, you're still using a system that closely resembles the ones the Medici used in the 1400s. It's still a chain of correspondent banks passing messages to one another - just a little faster. While using this system, banks often charge flat fees and an average of six percent just to move digital money from one database to another. <a href="https://x.com/Wise">Wise</a> built adjacent to this system to offer faster, cheaper cross-border payments and moved $243 billion in volume last year. As of 2025, the GENIUS Act brought stablecoins under federal regulation for the first time, giving American enterprises the green light to start using them for payouts, treasury management, and cross-border payments.</p>
+</article>
+
+<article>
+<p>These challengers often attack from one of two directions: from the bottom up and from the top down.</p>
+</article>
+
+<article>
+<p>The bottom-up challengers look to recreate core banking rails with best-in-class technology to serve the modern company in ways that geriatric banks cannot. <a href="https://x.com/column">Column</a> might be the best example. In 2021, Column cofounders William and Annie Hockey bought a bank in Northern California. Instead of running the bank on decades-old vendor software, they built a fundamentally more advanced banking system, ledger, APIs, and data model from scratch. Like all other OCC-chartered banks, Column plugs directly into the Federal Reserve, but the highly optimized technical stack means their customers can build more robust and scalable solutions. Today, Column powers some of the largest fintechs in the world like Brex, Wise, and Bilt.</p>
+<p>The top-down challengers take the opposite approach. They build a wedge in a financial area adjacent to the core banking rails and then work backwards to become a bank. <a href="https://x.com/tryramp">Ramp</a> is one of the fastest-growing fintechs in the last decade, raising at a $60 billion valuation last month with more than 70,000 businesses using their platform. They started by providing businesses with corporate cards and expense management software (using Column's banking stack) but recently applied for an OCC trust charter, an important first step towards becoming a real bank. Ramp built a tech company focused on empowering businesses with the data they deserve and is now looking to use this experience to move down the banking stack and into the more primitive layers.</p>
+<p>Some banks look at this reality and are threatened. Last year, America's biggest banks and their trade groups spent nearly $90 million in lobbying the government, in part to help protect their precious profits by keeping faster and more technically enabled competitors at bay.</p>
+<p>I find this response to competition pitiful. It's equivalent to the spoiled rich kid on the playground trying to tattle to their teacher that their classmate can run faster and it's not fair. Those who started many of the biggest private banks in the world were rebels and relentless upstarts in their own time. Now these institutions are run by bureaucrats who like to eat their cake off fine china and resent those who work hard to take that cake away.</p>
+<p>I want to remind these bureaucrats that all is not lost. As American industrialist Henry Kaiser said, "Problems are only opportunities in work clothes," and there is immense opportunity to add to a bank's arsenal of monetary technology.</p>
+<p>The role of any enterprise is to deliver value to its customers, and banks are no exception. Column and Ramp use technologies derived from an obsession with their customers. I've spoken with leaders at both of these organizations who describe their philosophy as "customer obsession as a strategy". They win by asking what their clients need next and shipping it. Most large banks stopped asking these questions decades ago. Their customers stay out of habit, not love.</p>
+<p>We see this in the market share being eaten by the modern "banking services" fintechs that we spoke about before. There are two pieces of technology in particular that have the potential to radically improve the capability of banks to serve their clients: stablecoins and AI.</p>
+<p>While many banks see these innovations as a threat, we must remember that technology is a tool, and those who wield the tool will reap the rewards.</p>
+<p>For example, stablecoins can help banks settle international payments 24/7, 365 days per year. Instead of keeping cash parked in dozens of foreign accounts just to make those payments possible, a bank can hold a single pool of digital dollars that moves anywhere in seconds, freeing up cash that can be put to work instead of sitting idle.</p>
+<p>AI can help banks streamline compliance and better monitor for fraud and lending risk. More importantly, it can help customers better understand their finances, open up opportunities for AI agents to assist in financial management, and improve the terrible customer service experience that most of us have come to expect from our banks.</p>
+<p>Remember, banks have done this before: coins, bills of exchange, the telegraph, credit cards, and online banking. Each was a new tool, a modern piece of advanced technology, and the banks that adopted these tools survived into the next era. Stablecoins and AI are simply the next tools on the table.</p>
+<p id="different">Now, the bold assertion against the Lindy effect in banking: this time is different. In the past, banks had decades, sometimes centuries, to adopt new technologies. It took nearly 1,800 years to go from coins to the bill of exchange, 700 more to reach the telegraph, a century to get SWIFT, and 50 more years to get instant payments. Competition was also slower; from 2010 to 2024, fewer than seven new banks were chartered each year. Today, a competitor can get an OCC charter in a year (Revolut won conditional approval in a record 182 days) and, by the next year, millions of customers or billions of dollars in deposits on a banking platform that far outperforms the antiquated capabilities of most large banks.</p>
+</article>
+
+<article>
+<p>AI labs are coming out with new frontier models every other week, and the top fintech companies are rapidly shipping tools to enable advanced AI agents to interact with money in a way most banks cannot comprehend. Simultaneously, stablecoin supply grew 50 percent in a year, with about two-thirds of it held in emerging markets.</p>
+<p>To be fair, none of these challengers poses an existential threat to the big banks like Citi or JPMorgan today. Erebor's $7 billion in deposits is a rounding error at JPMorgan, which holds more than $2 trillion. No one should expect the giants to collapse in the next decade because they skipped stablecoins and AI.</p>
+<p>But that's not how incumbents die. They die slowly, one customer at a time. The next generation of companies and consumers are choosing their bank, but have expectations on par with only those who offer better banking services than the giants can provide. First it's a defense-tech startup, then it's a family in Mexico. Market share erodes, then compounds, and the decline happens gradually, then all at once.</p>
+<p>The traditional big banks must make their decisions on a timeline that they have never had before. Will they innovate or will they fade from existence?</p>
+<p>Remember, the role of the bank has never changed. What changes is who has their horse in the race. In 1904, a son of Italian immigrants named A.P. Giannini opened a small bank in San Francisco to serve the immigrants that the big banks ignored. This bank became Bank of America, and it would later mail one of the first credit cards (called the BankAmericard) to Fresno. For every upstart like Giannini, there are incumbents who fade away. In 1984, America had more than 14,000 banks. Today, it has fewer than 4,300.</p>
+</article>
+
+<article>
+<p>Every era has its giants, and every era has its upstarts. The only constant is that the institutions that stop serving their customers better are eventually replaced by those that do.</p>
+<p>With the world changing faster than most of us can keep up with, it's time for the largest institutions to take a long look in the mirror. Banking will survive. It always has, and it always will. The only question is whether today's banks will survive rapid change.</p>
+<div class="end">
+ <p>If this made you think, pass it on.</p>
+ <div class="acts">
+  <a class="btn" id="shareEnd" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+  <button class="btn ghost" data-copy="">Copy link</button>
+  <a class="btn ghost" href="https://x.com/intent/follow?screen_name=DanteReminick" target="_blank" rel="noopener">Follow @DanteReminick</a>
+ </div>
+ <p class="hint">Tip: select any sentence in the essay to post it on X.</p>
+</div>
+</article>
+</main>
+<footer class="band stone"><div class="in">The Role of the Bank · Dante Reminick · <a href="https://x.com/DanteReminick">@DanteReminick</a></div></footer>
+<button id="sel" type="button">Post on X</button>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const SHARE_URL='https://dantereminick.com/essays/role-of-the-bank';
+const HANDLE='DanteReminick';
+const base=()=>SHARE_URL||location.href.split('#')[0];
+const link=h=>base()+(h?'#'+h:'');
+const intent=(t,h)=>'https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(link(h))+'&via='+HANDLE;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)};
+
+const main='The Role of the Bank: banking is necessary, the banks are not.';
+document.getElementById('shareTop').href=intent(main);
+document.getElementById('shareEnd').href=intent(main);
+for(const b of document.querySelectorAll('blockquote')){const sec=b.closest('[id]')?.id||'';b.querySelector('.tw').href=intent('"'+b.querySelector('p').textContent.trim()+'"',sec==='pillars'?'pillars':'')}
+
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async e=>{e.preventDefault();const u=link(b.dataset.copy);try{await navigator.clipboard.writeText(u);toast('Link copied')}catch(err){toast(u)}});
+
+const words=document.querySelector('main').textContent.trim().split(/\s+/).length;
+document.getElementById('rt').textContent=Math.max(1,Math.round(words/230))+' min read';
+
+const bar=document.getElementById('bar');
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const ev=[[-8000,'Farming surplus in the Levant','Surplus','Surplus'],[-3000,'Temples take grain deposits','c. 3000 BC','Grain'],[-1754,'Code of Hammurabi sets interest','c. 1754 BC','Hammurabi'],[-600,'Lydian stater, the first standard coin','c. 600 BC','Coins'],[1150,'Genoese bill of exchange','1100s','Bills of exchange'],[1728,'Line of credit, Royal Bank of Scotland','1728',''],[1791,'Bank of the United States','1791',''],[1850,'Telegraph wires money','1800s',''],[1958,'Credit cards mailed to Fresno','1958',''],[1973,'SWIFT network','1973',''],[2025,'Instant payments and regulated stablecoins','2016–25','']];
+if(document.getElementById('legs'))document.getElementById('legs').innerHTML=ev.map(e=>'<li class="'+(e[0]>=1700?'r':'')+'"><b>'+(e[0]<0?e[2]:e[2])+'</b><span>'+e[1]+'</span></li>').join('');
+const tl=document.querySelector('#tl svg');
+const drawTL=()=>{const W=tl.clientWidth,H=tl.clientHeight,m=8,y=H*.52,nar=W<520;const X=v=>m+(v+8000)/10026*(W-2*m);
+ let s='<rect x="'+m+'" y="'+(y-2)+'" width="'+(W-2*m)+'" height="4" fill="var(--ink)"/>';
+ const tk=nar?[-8000,-4000,1]:[-8000,-6000,-4000,-2000,1];
+ for(const t of tk)s+='<text x="'+X(t)+'" y="'+(H-6)+'" text-anchor="'+(t===-8000?'start':'middle')+'" style="fill:var(--soft)">'+(t===1?'1 CE':(-t)+' BC')+'</text>';
+ s+='<text x="'+(W-m)+'" y="'+(H-6)+'" text-anchor="end" style="fill:var(--soft)">Today</text>';
+ const x0=X(1700);s+='<path d="M'+x0+' '+(y-26)+'V'+(y-34)+'H'+(W-m)+'V'+(y-26)+'" fill="none" stroke="var(--brick)" stroke-width="2"/>';
+ s+='<text class="hot" x="'+(W-m)+'" y="'+(y-44)+'" text-anchor="end">'+(nar?'6 of 11 leaps: last 300 yrs':'6 of 11 leaps in the last 300 years')+'</text>';
+ const lab=[[0,-1,'start'],[1,1,'middle'],[2,-2,'middle'],[3,1,'middle'],[4,-1,'end']];
+ for(const [i,row,an] of lab){const x=X(ev[i][0]);const ty=row<0?y+row*44+ (row===-2?0:22):y+34;const yy=row===-1?y-22:row===-2?y-66:y+32;
+  if(row===-2&&nar)continue;
+  s+='<line x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="'+(row<0?yy+6:yy-16)+'" stroke="var(--line)" stroke-width="1.5"/>';
+  s+='<text x="'+(an==='end'?x+6:an==='start'?x-6:x)+'" y="'+yy+'" text-anchor="'+an+'">'+(nar&&i===4?'Bills':ev[i][3])+'</text>'}
+ for(const e of ev){const hot=e[0]>=1700;s+='<circle cx="'+X(e[0])+'" cy="'+y+'" r="'+(hot?6:8)+'" fill="'+(hot?'var(--brick)':'var(--ink)')+'" stroke="var(--stone)" stroke-width="2.5"/>'}
+ tl.innerHTML=s};
+if(tl){const roTL=new ResizeObserver(drawTL);roTL.observe(tl);}
+
+const rows=(id,data,max,hot)=>{if(!document.getElementById(id))return;document.getElementById(id).innerHTML=data.map((d,i)=>'<div class="row'+(hot(i)?' r':'')+'"><span>'+d[0]+'</span><div class="trk"><div class="fill" style="--w:'+Math.max(.6,d[1]/max*100)+'%"></div></div><b>'+d[2]+'</b></div>').join('')};
+rows('usbanks',[['1789',3,'3'],['1800',30,'~30'],['1840',834,'834']],834,i=>i===2);
+rows('gaps',[['Coins to bill of exchange',1800,'~1,800 yrs'],['To the telegraph',700,'~700 yrs'],['To SWIFT',100,'~100 yrs'],['To instant payments',50,'~50 yrs'],['New charter to millions of customers',1,'~1 yr']],1800,i=>i===4);
+rows('count',[['1984',14000,'14,000+'],['Today',4300,'<4,300']],14000,i=>i===1);
+
+const fac='<svg viewBox="0 0 360 250" role="presentation"><polygon class="stone2" points="20,62 180,8 340,62"/><rect class="stone2" x="12" y="62" width="336" height="18"/>'+[0,1,2].map(i=>{const x=52+i*104;return '<g><rect class="stone2" x="'+(x-8)+'" y="80" width="68" height="10"/><rect class="c" data-p="'+i+'" x="'+x+'" y="90" width="52" height="118"/>'+[1,2,3].map(k=>'<rect x="'+(x+k*13-1)+'" y="94" width="2" height="110" fill="var(--bg)" opacity=".35"/>').join('')+'<rect class="stone2" x="'+(x-8)+'" y="208" width="68" height="8"/></g>'}).join('')+'<rect class="stone2" x="12" y="216" width="336" height="10"/><rect class="stone2" x="0" y="226" width="360" height="12"/></svg>';
+for(const f of document.querySelectorAll('.facade'))f.innerHTML=fac;
+const setP=p=>{for(const el of document.querySelectorAll('.facade .c,.plab span,#pchip span'))el.classList.toggle('on',+el.dataset.p===p)};
+const heads=[...document.querySelectorAll('h3[data-p]')];
+const chip=document.getElementById('pchip'),pil=document.getElementById('pillars');
+const pickP=()=>{let p=-1;for(const h of heads)if(h.getBoundingClientRect().top<innerHeight*.45)p=+h.dataset.p;const r=pil?pil.getBoundingClientRect():{top:0,bottom:0};if(chip)chip.style.visibility=r.top<innerHeight*.5&&r.bottom>120?'visible':'hidden';setP(p)};
+addEventListener('scroll',pickP,{passive:true});pickP();
+
+const amt=document.getElementById('amt');
+const calc=()=>{const v=Math.round(100*Math.pow(1000,amt.value/100)/100)*100;const f=v*.06;document.getElementById('amtv').textContent='$'+v.toLocaleString('en-US');document.getElementById('feeo').textContent='$'+Math.round(f).toLocaleString('en-US')};
+if(amt){amt.addEventListener('input',calc);calc();}
+
+const sel=document.getElementById('sel');let selText='';
+const hideSel=()=>{sel.style.display='none'};
+document.addEventListener('selectionchange',()=>{const s=getSelection();const t=s?s.toString().trim():'';if(!t||t.length<12||!s.rangeCount){hideSel();return}const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||!n.closest('main article')){hideSel();return}const r=s.getRangeAt(0).getBoundingClientRect();selText=t.length>230?t.slice(0,227)+'…':t;sel.style.left=Math.min(Math.max(r.left+r.width/2+scrollX,70),document.documentElement.clientWidth-70)+'px';sel.style.top=(r.top+scrollY)+'px';sel.style.display='block'});
+sel.addEventListener('mousedown',e=>e.preventDefault());
+sel.addEventListener('click',()=>{const a=document.createElement('a');a.href=intent('"'+selText+'"');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();hideSel()});
+
+const goHash=()=>{const h=location.hash.slice(1);if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}};
+addEventListener('hashchange',goHash);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat · Dante Reminick</title>
+<meta name="description" content="Onchain FX is the buzzword of the moment. The stablecoin sandwich needs a lot more in the middle before it delivers.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dantereminick.com/essays/onchain-fx">
+<link rel="canonical" href="https://dantereminick.com/essays/onchain-fx">
+<meta property="og:title" content="Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat">
+<meta property="og:description" content="Onchain FX is the buzzword of the moment. The stablecoin sandwich needs a lot more in the middle before it delivers.">
+<meta property="og:image" content="https://pbs.twimg.com/media/G4ZDk41XUAABcAb?format=jpg&name=medium">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@DanteReminick">
+<meta name="twitter:title" content="Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat">
+<meta name="twitter:description" content="Onchain FX is the buzzword of the moment. The stablecoin sandwich needs a lot more in the middle before it delivers.">
+<meta name="twitter:image" content="https://pbs.twimg.com/media/G4ZDk41XUAABcAb?format=jpg&name=medium">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE a serious long read with a pulse: newspaper explainer, written to be argued about on X
+   IDEA a bank's own record: a clay-tablet ledger running 10,000 years, ending in a stone bank facade
+   PICTURE the 10,000-year band where the leaps crowd the right edge; the three-column facade that fills as you read
+   COLOUR stone #e7e4df bands, near-black ink, clay brick #c8371e for the point that matters, white reading ground
+   TYPE Instrument Sans 800 display + Instrument Sans 400 text
+   LAYOUT laptop: title over full-width band, then a 660px column with figures breaking wide and a sticky facade beside the pillars; phone: title, band, text, slim sticky pillar bar */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#141210);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#3d3c39,#a8a6a2);--stone:light-dark(#efeee9,#1a1a1a);--line:light-dark(#e2e0db,#333333);--brick:light-dark(#1f4fd1,#7d9bff);--col:light-dark(#dedcd6,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.66 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.stone{background:var(--stone)}
+.in{max-width:1180px;margin:0 auto}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brick);z-index:30}
+h1{font-size:clamp(44px,8vw,92px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+.dek{font-size:clamp(19px,2.4vw,26px);line-height:1.3;margin:0 0 22px;max-width:40ch;text-wrap:balance}
+.dek span{color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.fig{position:relative;min-height:184px;margin-top:30px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:500 14px "Instrument Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--stone);stroke-width:4px}
+svg text.hot{fill:var(--brick);font-weight:700}
+.legs{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:6px 28px;font-size:15px}
+.legs li{display:flex;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.legs b{flex:none;width:6.4em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legs li.r b{color:var(--brick)}
+article{max-width:660px;margin:0 auto}
+article p{margin:0 0 1.15em}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:1.6em 0 .6em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:1.6em 0 .5em;display:flex;gap:12px;align-items:baseline}
+h3 i{font-style:normal;color:var(--brick);font-weight:800}
+.anch{opacity:0;font-size:15px;color:var(--soft);text-decoration:none;border:0;background:none;cursor:pointer;padding:0 4px}
+h2:hover .anch,h3:hover .anch,.anch:focus-visible{opacity:1}
+.lead::first-letter{float:left;font-size:4.4em;line-height:.82;font-weight:800;margin:.08em .1em 0 0;color:var(--brick)}
+blockquote{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--brick)}
+blockquote p{font-size:clamp(22px,3vw,28px);line-height:1.25;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.tw{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.tw:hover{border-color:var(--ink)}
+.tw svg{width:14px;height:14px;fill:currentColor}
+.wide{max-width:1000px;margin:2.2em auto;padding:clamp(18px,3vw,32px);background:var(--stone);border-radius:6px}
+.wide h4{margin:0 0 4px;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.wide .sub{margin:0 0 18px;color:var(--soft);font-size:15px}
+.src{font-size:13px;color:var(--soft);margin:14px 0 0}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.trk{height:22px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--ink);width:var(--w);transition:width 1s ease}
+.row.r .fill{background:var(--brick)}
+.row b{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;min-width:4.5em}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.strip div{padding:14px 12px;border-left:1px solid var(--line)}
+.strip div:first-child{border-left:0}
+.strip b{display:block;font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.strip span{font-size:14px;color:var(--soft)}
+.strip div:last-child b{color:var(--brick)}
+.pil{display:grid;gap:40px}
+@media(min-width:1000px){.pil{grid-template-columns:minmax(0,660px) minmax(0,380px);justify-content:center}.pil article{margin:0}.side{position:sticky;top:84px;align-self:start}}
+.facade svg{width:100%;height:auto;display:block}
+.facade .c{fill:var(--col);transition:fill .5s}
+.facade .c.on{fill:var(--brick)}
+.facade .stone2{fill:var(--ink)}
+.plab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:15px;font-weight:700;margin-top:8px}
+.plab span{color:var(--soft);transition:color .4s}
+.plab span.on{color:var(--brick)}
+#pchip{position:sticky;top:3px;z-index:20;display:none;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;font-weight:700;gap:6px;justify-content:center}
+#pchip span{padding:4px 12px;border-radius:999px;color:var(--soft)}
+#pchip span.on{background:var(--brick);color:#fff}
+@media(max-width:999px){#pchip{display:flex}.side{display:none}}
+.facade.top{display:none;max-width:420px;margin:0 auto 10px}
+@media(max-width:999px){.facade.top{display:block}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three h5{margin:0 0 8px;font-size:15px;color:var(--soft);font-weight:700}
+.stat{border-top:1px solid var(--line);padding:8px 0}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft);display:block;line-height:1.35}
+.stack3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.lyr{display:grid;gap:6px}
+.lyr div{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px;font-size:14px;font-weight:600;text-align:center}
+.arw{display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:14px;text-align:center;gap:6px}
+.arw .ln{flex:1;width:4px;background:var(--brick);border-radius:2px;position:relative;min-height:60px}
+.arw b{font-size:16px}
+.arw span{color:var(--soft);line-height:1.3}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+.calc output{display:block;font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--brick);background:transparent}
+.cmp{display:grid;gap:8px;font-size:15px}
+.cmp div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px}
+.cmp b{white-space:nowrap}
+.end{border-top:1px solid var(--line);margin-top:2.4em;padding-top:28px}
+.end p{font-size:19px;font-weight:600;margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#sel{position:absolute;z-index:40;display:none;transform:translate(-50%,-100%);margin-top:-10px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;min-height:40px;padding:0 14px;font:600 14px "Instrument Sans",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgb(0 0 0/.2)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100% - 32px)}
+#toast.show{opacity:1}
+.hint{font-size:14px;color:var(--soft);margin-top:14px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:640px){body{font-size:17px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.three{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row .trk{grid-column:1/-1;grid-row:2}.stack3{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px}.lyr div{font-size:13px;padding:8px 4px}}
+@media(prefers-reduced-motion:reduce){.fill,.facade .c{transition:none}}
+h1,h2,.dek,blockquote p,.strip b,.stat b,.calc output{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.015em}
+h1{font-weight:300;font-size:clamp(52px,8.4vw,104px)}h2{font-weight:400;font-size:clamp(34px,4.6vw,52px)}.dek{font-style:italic;font-size:clamp(22px,2.6vw,30px)}blockquote p{font-weight:500;font-size:clamp(26px,3.2vw,34px)}.strip b,.stat b{font-weight:500}.calc output{font-weight:400}.lead::first-letter{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+figure.img{margin:34px 0}figure.img img{display:block;width:100%;height:auto;border-radius:6px}
+main ul{padding-left:1.2em;margin:0 0 1.2em}main li{margin:.45em 0}
+.meta .date{color:var(--soft)}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a id="home" href="../essays.html" style="position:absolute;top:14px;left:max(5vw,16px);z-index:5;font:400 15px 'Instrument Sans',sans-serif;text-decoration:none;color:var(--ink)">← Essays</a>
+
+<header class="band stone" id="top" style="padding-top:64px">
+  <div class="in">
+    <h1>Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat</h1>
+    <p class="dek">Onchain FX is the buzzword of the moment. The stablecoin sandwich needs a lot more in the middle before it delivers.</p>
+    <div class="meta">
+      <span>By <b><a href="https://x.com/DanteReminick">Dante Reminick</a></b></span>
+      <span class="date">Oct 29, 2025</span>
+      <span id="rt">3 min read</span>
+      <a class="btn" id="shareTop" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+      <button class="btn ghost" data-copy="">Copy link</button>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+<article>
+<p class="lead">It’s exciting to see the term “Onchain FX” bombarding X and LinkedIn lately.</p>
+<p>For those unfamiliar, onchain FX is the idea that it becomes easier to move between global currencies when you use stablecoins as an intermediary currency. Stablecoins make FX more efficient by enabling faster transfers and lower costs, especially for long-tail currency pairs.</p>
+<p>Most people who think about onchain FX are referring to a flow like this:</p>
+<figure class="img"><img src="https://pbs.twimg.com/media/G4Y-UaPXwAAd9Xb.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+<p>The diagram above shows what many in the industry call the <b>”Stabelcoin Sandwich”</b> - meaning that money begins and ends with fiat, but uses a stablecoin in the middle to leverage more efficient transfer rails. This is also how onchain FX works today.</p>
+<p><b>But when it comes to the future of onchain FX, we are thinking about it all wrong.</b></p>
+<p>We see new local currency stablecoins launching every month. Most recently, JPYC, a stablecoin backed by the Japanese Yen, went live across several chains. Others, representing currencies like the Malaysian Ringgit, Indonesian Rupiah, and British Pound, are already working closely with banks and regulators in their home markets.</p>
+<p>The reality is that every single currency will most likely have at least 2 corresponding stablecoins. One that is designed as a yield-bearing asset (much like a bond) and another that is designed to be spent and moved around the world.</p>
+<p>After talking with the issuers of these emerging stablecoins, it is clear that they aim to be the most efficient way in and out of the local economy by creating niche, concentrated liquidity with deep ties to local money rails. Some governments may even start to create incentives around the creation and usage of these local currency stablecoins in order to mitigate the threat of over-dollarization on their economies.</p>
+<p>Now that more currencies are coming onchain, the landscape of onchain FX begins to look very different from the diagram above.</p>
+<p>If the proliferations of local currency stablecoins continue, the flow of onchain funds begins to look like this:</p>
+<figure class="img"><img src="https://pbs.twimg.com/media/G4Y-1S3WcAA5j4E.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>
+<p>In today’s fiat-based FX flow, the fastest way between two currencies is often through the Dollar. The same flow will most likely apply to onchain FX, given the massive liquidity edge that USDC and USDT currently hold across almost every chain. However, local currency stablecoins will most likely be the key to long tail fiat &lt;—&gt; stablecoin FX conversions.</p>
+<p>Luckily, today we have a ton of very smart (and very well-funded) folks working on solving the first and last mile of this flow. These people include the stablecoin issuers themselves, wallets, ramps, orchestrators, and more.</p>
+<p><b>However, very few are actually working on the miles in the middle. The meat of the stablecoin sandwich is being neglected!</b></p>
+<p>Moving between stablecoins (and chains) is going to be a critical piece of onchain FX and thus a critical piece of how money moves globally. Even today, with USDT and USDC (both backed by USD) dominating the market, people value these stablecoins differently based on local currency liquidity/utility, regulatory implications, or simply personal preference.</p>
+<p>For example, let’s imagine that a PSP wanted to move money between the E.U. and Bolivia. In Europe, businesses might want to use USDC or EuroC because they are easily accessible and fully MICA compliant. However, in Bolivia, USDT has much deeper local liquidity. In fact, it’s often cheaper to offramp USDT into Bolivianos than it is to offramp USDC. Even if the transaction were to settle in stablecoins, holders would presumably prefer USDT to USDC given the disproportionate rate of adoption in the country.</p>
+<p>So, as counterintuitive as it sounds, it might be <b>most efficient to move between USDC and USDT in the middle of this payment flow</b>. Keep in mind that this example isn’t even considering the possibility of a Bolivian Peso stablecoin and the FX implications that would follow.</p>
+<p>For most retail users, moving between various stablecoins and chains can be done for a moderately affordable price via various decentralized intent networks or liquidity pools.</p>
+<p>But most FX will not be done by retail users. It will be done by institutions and regulated payment companies that are unable to use these tools due to compliance obligations. More specifically, these parties must comply with travel rule obligations, OFAC screenings, etc., which are impossible due to invisible counterparties in most DeFi solutions.</p>
+<p>The market is wide open for new entrants to scoop up the onchain FX space. The next wave of innovation in onchain FX won’t come from faster bridges or deeper liquidity - it’ll come from making the “middle mile” compliant, transparent, and interoperable. The race is on.</p>
+</article>
+
+<article>
+<div class="end">
+ <p>If this made you think, pass it on.</p>
+ <div class="acts">
+  <a class="btn" id="shareEnd" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+  <button class="btn ghost" data-copy="">Copy link</button>
+  <a class="btn ghost" href="https://x.com/intent/follow?screen_name=DanteReminick" target="_blank" rel="noopener">Follow @DanteReminick</a>
+ </div>
+ <p class="hint">Tip: select any sentence in the essay to post it on X.</p>
+</div>
+</article>
+</main>
+<footer class="band stone"><div class="in">Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat · <a href="../index.html">Dante Reminick</a> · <a href="https://x.com/DanteReminick">@DanteReminick</a></div></footer>
+<button id="sel" type="button">Post on X</button>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const SHARE_URL='https://dantereminick.com/essays/onchain-fx';
+const HANDLE='DanteReminick';
+const base=()=>SHARE_URL||location.href.split('#')[0];
+const link=h=>base()+(h?'#'+h:'');
+const intent=(t,h)=>'https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(link(h))+'&via='+HANDLE;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)};
+
+const main="Onchain FX 2.0: Your Stablecoin Sandwich Needs More Meat, by Dante Reminick";
+document.getElementById('shareTop').href=intent(main);
+document.getElementById('shareEnd').href=intent(main);
+for(const b of document.querySelectorAll('blockquote')){const sec=b.closest('[id]')?.id||'';b.querySelector('.tw').href=intent('"'+b.querySelector('p').textContent.trim()+'"',sec==='pillars'?'pillars':'')}
+
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async e=>{e.preventDefault();const u=link(b.dataset.copy);try{await navigator.clipboard.writeText(u);toast('Link copied')}catch(err){toast(u)}});
+
+const words=document.querySelector('main').textContent.trim().split(/\s+/).length;
+document.getElementById('rt').textContent=Math.max(1,Math.round(words/230))+' min read';
+
+const bar=document.getElementById('bar');
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const ev=[[-8000,'Farming surplus in the Levant','Surplus','Surplus'],[-3000,'Temples take grain deposits','c. 3000 BC','Grain'],[-1754,'Code of Hammurabi sets interest','c. 1754 BC','Hammurabi'],[-600,'Lydian stater, the first standard coin','c. 600 BC','Coins'],[1150,'Genoese bill of exchange','1100s','Bills of exchange'],[1728,'Line of credit, Royal Bank of Scotland','1728',''],[1791,'Bank of the United States','1791',''],[1850,'Telegraph wires money','1800s',''],[1958,'Credit cards mailed to Fresno','1958',''],[1973,'SWIFT network','1973',''],[2025,'Instant payments and regulated stablecoins','2016–25','']];
+if(document.getElementById('legs'))document.getElementById('legs').innerHTML=ev.map(e=>'<li class="'+(e[0]>=1700?'r':'')+'"><b>'+(e[0]<0?e[2]:e[2])+'</b><span>'+e[1]+'</span></li>').join('');
+const tl=document.querySelector('#tl svg');
+const drawTL=()=>{const W=tl.clientWidth,H=tl.clientHeight,m=8,y=H*.52,nar=W<520;const X=v=>m+(v+8000)/10026*(W-2*m);
+ let s='<rect x="'+m+'" y="'+(y-2)+'" width="'+(W-2*m)+'" height="4" fill="var(--ink)"/>';
+ const tk=nar?[-8000,-4000,1]:[-8000,-6000,-4000,-2000,1];
+ for(const t of tk)s+='<text x="'+X(t)+'" y="'+(H-6)+'" text-anchor="'+(t===-8000?'start':'middle')+'" style="fill:var(--soft)">'+(t===1?'1 CE':(-t)+' BC')+'</text>';
+ s+='<text x="'+(W-m)+'" y="'+(H-6)+'" text-anchor="end" style="fill:var(--soft)">Today</text>';
+ const x0=X(1700);s+='<path d="M'+x0+' '+(y-26)+'V'+(y-34)+'H'+(W-m)+'V'+(y-26)+'" fill="none" stroke="var(--brick)" stroke-width="2"/>';
+ s+='<text class="hot" x="'+(W-m)+'" y="'+(y-44)+'" text-anchor="end">'+(nar?'6 of 11 leaps: last 300 yrs':'6 of 11 leaps in the last 300 years')+'</text>';
+ const lab=[[0,-1,'start'],[1,1,'middle'],[2,-2,'middle'],[3,1,'middle'],[4,-1,'end']];
+ for(const [i,row,an] of lab){const x=X(ev[i][0]);const ty=row<0?y+row*44+ (row===-2?0:22):y+34;const yy=row===-1?y-22:row===-2?y-66:y+32;
+  if(row===-2&&nar)continue;
+  s+='<line x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="'+(row<0?yy+6:yy-16)+'" stroke="var(--line)" stroke-width="1.5"/>';
+  s+='<text x="'+(an==='end'?x+6:an==='start'?x-6:x)+'" y="'+yy+'" text-anchor="'+an+'">'+(nar&&i===4?'Bills':ev[i][3])+'</text>'}
+ for(const e of ev){const hot=e[0]>=1700;s+='<circle cx="'+X(e[0])+'" cy="'+y+'" r="'+(hot?6:8)+'" fill="'+(hot?'var(--brick)':'var(--ink)')+'" stroke="var(--stone)" stroke-width="2.5"/>'}
+ tl.innerHTML=s};
+if(tl){const roTL=new ResizeObserver(drawTL);roTL.observe(tl);}
+
+const rows=(id,data,max,hot)=>{if(!document.getElementById(id))return;document.getElementById(id).innerHTML=data.map((d,i)=>'<div class="row'+(hot(i)?' r':'')+'"><span>'+d[0]+'</span><div class="trk"><div class="fill" style="--w:'+Math.max(.6,d[1]/max*100)+'%"></div></div><b>'+d[2]+'</b></div>').join('')};
+rows('usbanks',[['1789',3,'3'],['1800',30,'~30'],['1840',834,'834']],834,i=>i===2);
+rows('gaps',[['Coins to bill of exchange',1800,'~1,800 yrs'],['To the telegraph',700,'~700 yrs'],['To SWIFT',100,'~100 yrs'],['To instant payments',50,'~50 yrs'],['New charter to millions of customers',1,'~1 yr']],1800,i=>i===4);
+rows('count',[['1984',14000,'14,000+'],['Today',4300,'<4,300']],14000,i=>i===1);
+
+const fac='<svg viewBox="0 0 360 250" role="presentation"><polygon class="stone2" points="20,62 180,8 340,62"/><rect class="stone2" x="12" y="62" width="336" height="18"/>'+[0,1,2].map(i=>{const x=52+i*104;return '<g><rect class="stone2" x="'+(x-8)+'" y="80" width="68" height="10"/><rect class="c" data-p="'+i+'" x="'+x+'" y="90" width="52" height="118"/>'+[1,2,3].map(k=>'<rect x="'+(x+k*13-1)+'" y="94" width="2" height="110" fill="var(--bg)" opacity=".35"/>').join('')+'<rect class="stone2" x="'+(x-8)+'" y="208" width="68" height="8"/></g>'}).join('')+'<rect class="stone2" x="12" y="216" width="336" height="10"/><rect class="stone2" x="0" y="226" width="360" height="12"/></svg>';
+for(const f of document.querySelectorAll('.facade'))f.innerHTML=fac;
+const setP=p=>{for(const el of document.querySelectorAll('.facade .c,.plab span,#pchip span'))el.classList.toggle('on',+el.dataset.p===p)};
+const heads=[...document.querySelectorAll('h3[data-p]')];
+const chip=document.getElementById('pchip'),pil=document.getElementById('pillars');
+const pickP=()=>{let p=-1;for(const h of heads)if(h.getBoundingClientRect().top<innerHeight*.45)p=+h.dataset.p;const r=pil?pil.getBoundingClientRect():{top:0,bottom:0};if(chip)chip.style.visibility=r.top<innerHeight*.5&&r.bottom>120?'visible':'hidden';setP(p)};
+addEventListener('scroll',pickP,{passive:true});pickP();
+
+const amt=document.getElementById('amt');
+const calc=()=>{const v=Math.round(100*Math.pow(1000,amt.value/100)/100)*100;const f=v*.06;document.getElementById('amtv').textContent='$'+v.toLocaleString('en-US');document.getElementById('feeo').textContent='$'+Math.round(f).toLocaleString('en-US')};
+if(amt){amt.addEventListener('input',calc);calc();}
+
+const sel=document.getElementById('sel');let selText='';
+const hideSel=()=>{sel.style.display='none'};
+document.addEventListener('selectionchange',()=>{const s=getSelection();const t=s?s.toString().trim():'';if(!t||t.length<12||!s.rangeCount){hideSel();return}const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||!n.closest('main article')){hideSel();return}const r=s.getRangeAt(0).getBoundingClientRect();selText=t.length>230?t.slice(0,227)+'…':t;sel.style.left=Math.min(Math.max(r.left+r.width/2+scrollX,70),document.documentElement.clientWidth-70)+'px';sel.style.top=(r.top+scrollY)+'px';sel.style.display='block'});
+sel.addEventListener('mousedown',e=>e.preventDefault());
+sel.addEventListener('click',()=>{const a=document.createElement('a');a.href=intent('"'+selText+'"');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();hideSel()});
+
+const goHash=()=>{const h=location.hash.slice(1);if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}};
+addEventListener('hashchange',goHash);
+}
+</script>
+</body>
+</html>
