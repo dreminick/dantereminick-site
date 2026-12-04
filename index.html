@@ -66,8 +66,10 @@ addEventListener('load',fit);
  chars.pop();
  const cur=document.createElement('i');cur.className='caret';cur.setAttribute('aria-hidden','true');h.appendChild(cur);
  let last=null;
+ /* Antonio: ascender 2365, descender 285, cap height 1760 -> caret spans exactly the capitals */
+ const CAP_TOP=(2365-1760)/2650,CAP_H=1760/2650;
  const place=()=>{const hb=h.getBoundingClientRect(),ref=last||chars[0],rb=ref.getBoundingClientRect();
-  cur.style.left=((last?rb.right:rb.left)-hb.left+ (last?rb.width*.06:0))+'px';cur.style.top=(rb.top-hb.top+rb.height*.12)+'px';cur.style.height=(rb.height*.74)+'px';cur.style.width=Math.max(3,rb.height*.045)+'px'};
+  cur.style.left=((last?rb.right:rb.left)-hb.left+ (last?rb.width*.06:0))+'px';cur.style.top=(rb.top-hb.top+rb.height*CAP_TOP)+'px';cur.style.height=(rb.height*CAP_H)+'px';cur.style.width=Math.max(3,rb.height*.045)+'px'};
  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
  if(reduce){chars.forEach(c=>c&&c.classList.add('on'));cur.remove()}
  else{
