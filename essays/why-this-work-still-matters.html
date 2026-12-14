@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Why This Work Still Matters · Dante Reminick</title>
+<meta name="description" content="Money is critical. Money is broken. Now more than ever, money is fixable.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://dantereminick.com/essays/why-this-work-still-matters">
+<link rel="canonical" href="https://dantereminick.com/essays/why-this-work-still-matters">
+<meta property="og:title" content="Why This Work Still Matters">
+<meta property="og:description" content="Money is critical. Money is broken. Now more than ever, money is fixable.">
+<meta property="og:image" content="https://pbs.twimg.com/media/HX2sTvnXEAEW0xl?format=jpg&name=medium">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@DanteReminick">
+<meta name="twitter:title" content="Why This Work Still Matters">
+<meta name="twitter:description" content="Money is critical. Money is broken. Now more than ever, money is fixable.">
+<meta name="twitter:image" content="https://pbs.twimg.com/media/HX2sTvnXEAEW0xl?format=jpg&name=medium">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE a serious long read with a pulse: newspaper explainer, written to be argued about on X
+   IDEA a bank's own record: a clay-tablet ledger running 10,000 years, ending in a stone bank facade
+   PICTURE the 10,000-year band where the leaps crowd the right edge; the three-column facade that fills as you read
+   COLOUR stone #e7e4df bands, near-black ink, clay brick #c8371e for the point that matters, white reading ground
+   TYPE Instrument Sans 800 display + Instrument Sans 400 text
+   LAYOUT laptop: title over full-width band, then a 660px column with figures breaking wide and a sticky facade beside the pillars; phone: title, band, text, slim sticky pillar bar */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f3,#141210);--ink:light-dark(#141210,#ece8e2);--soft:light-dark(#3d3c39,#a8a6a2);--stone:light-dark(#efeee9,#1a1a1a);--line:light-dark(#e2e0db,#333333);--brick:light-dark(#1f4fd1,#7d9bff);--col:light-dark(#dedcd6,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.66 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--brick);text-underline-offset:3px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.stone{background:var(--stone)}
+.in{max-width:1180px;margin:0 auto}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--brick);z-index:30}
+h1{font-size:clamp(44px,8vw,92px);line-height:1;letter-spacing:-.035em;font-weight:800;margin:0 0 18px;text-wrap:balance}
+.dek{font-size:clamp(19px,2.4vw,26px);line-height:1.3;margin:0 0 22px;max-width:40ch;text-wrap:balance}
+.dek span{color:var(--soft)}
+.meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;font-size:15px;color:var(--soft)}
+.meta b{color:var(--ink);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.fig{position:relative;min-height:184px;margin-top:30px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:500 14px "Instrument Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--stone);stroke-width:4px}
+svg text.hot{fill:var(--brick);font-weight:700}
+.legs{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:6px 28px;font-size:15px}
+.legs li{display:flex;gap:12px;border-top:1px solid var(--line);padding-top:6px}
+.legs b{flex:none;width:6.4em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.legs li.r b{color:var(--brick)}
+article{max-width:660px;margin:0 auto}
+article p{margin:0 0 1.15em}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.025em;font-weight:800;margin:1.6em 0 .6em;text-wrap:balance}
+h3{font-size:24px;line-height:1.2;letter-spacing:-.01em;margin:1.6em 0 .5em;display:flex;gap:12px;align-items:baseline}
+h3 i{font-style:normal;color:var(--brick);font-weight:800}
+.anch{opacity:0;font-size:15px;color:var(--soft);text-decoration:none;border:0;background:none;cursor:pointer;padding:0 4px}
+h2:hover .anch,h3:hover .anch,.anch:focus-visible{opacity:1}
+.lead::first-letter{float:left;font-size:4.4em;line-height:.82;font-weight:800;margin:.08em .1em 0 0;color:var(--brick)}
+blockquote{margin:1.6em 0;padding:4px 0 4px 22px;border-left:4px solid var(--brick)}
+blockquote p{font-size:clamp(22px,3vw,28px);line-height:1.25;font-weight:700;letter-spacing:-.015em;margin:0 0 12px}
+.tw{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.tw:hover{border-color:var(--ink)}
+.tw svg{width:14px;height:14px;fill:currentColor}
+.wide{max-width:1000px;margin:2.2em auto;padding:clamp(18px,3vw,32px);background:var(--stone);border-radius:6px}
+.wide h4{margin:0 0 4px;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.wide .sub{margin:0 0 18px;color:var(--soft);font-size:15px}
+.src{font-size:13px;color:var(--soft);margin:14px 0 0}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(7em,13em) minmax(0,1fr) auto;gap:12px;align-items:center;font-size:15px}
+.trk{height:22px;background:color-mix(in srgb,var(--ink) 8%,transparent);border-radius:3px;overflow:hidden}
+.fill{height:100%;background:var(--ink);width:var(--w);transition:width 1s ease}
+.row.r .fill{background:var(--brick)}
+.row b{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;min-width:4.5em}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s}
+.strip div{padding:14px 12px;border-left:1px solid var(--line)}
+.strip div:first-child{border-left:0}
+.strip b{display:block;font-size:clamp(20px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.strip span{font-size:14px;color:var(--soft)}
+.strip div:last-child b{color:var(--brick)}
+.pil{display:grid;gap:40px}
+@media(min-width:1000px){.pil{grid-template-columns:minmax(0,660px) minmax(0,380px);justify-content:center}.pil article{margin:0}.side{position:sticky;top:84px;align-self:start}}
+.facade svg{width:100%;height:auto;display:block}
+.facade .c{fill:var(--col);transition:fill .5s}
+.facade .c.on{fill:var(--brick)}
+.facade .stone2{fill:var(--ink)}
+.plab{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:15px;font-weight:700;margin-top:8px}
+.plab span{color:var(--soft);transition:color .4s}
+.plab span.on{color:var(--brick)}
+#pchip{position:sticky;top:3px;z-index:20;display:none;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;font-weight:700;gap:6px;justify-content:center}
+#pchip span{padding:4px 12px;border-radius:999px;color:var(--soft)}
+#pchip span.on{background:var(--brick);color:#fff}
+@media(max-width:999px){#pchip{display:flex}.side{display:none}}
+.facade.top{display:none;max-width:420px;margin:0 auto 10px}
+@media(max-width:999px){.facade.top{display:block}}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.three h5{margin:0 0 8px;font-size:15px;color:var(--soft);font-weight:700}
+.stat{border-top:1px solid var(--line);padding:8px 0}
+.stat b{display:block;font-size:clamp(24px,3.4vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.1;white-space:nowrap}
+.stat span{font-size:14px;color:var(--soft);display:block;line-height:1.35}
+.stack3{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) minmax(0,1fr);gap:12px;align-items:stretch}
+.lyr{display:grid;gap:6px}
+.lyr div{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:10px;font-size:14px;font-weight:600;text-align:center}
+.arw{display:flex;flex-direction:column;align-items:center;justify-content:space-between;font-size:14px;text-align:center;gap:6px}
+.arw .ln{flex:1;width:4px;background:var(--brick);border-radius:2px;position:relative;min-height:60px}
+.arw b{font-size:16px}
+.arw span{color:var(--soft);line-height:1.3}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.calc label{display:block;font-weight:700;margin-bottom:8px;font-size:15px}
+.calc output{display:block;font-size:clamp(34px,5vw,52px);font-weight:800;letter-spacing:-.03em;line-height:1;white-space:nowrap}
+input[type=range]{width:100%;height:44px;accent-color:var(--brick);background:transparent}
+.cmp{display:grid;gap:8px;font-size:15px}
+.cmp div{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:8px}
+.cmp b{white-space:nowrap}
+.end{border-top:1px solid var(--line);margin-top:2.4em;padding-top:28px}
+.end p{font-size:19px;font-weight:600;margin:0 0 16px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+#sel{position:absolute;z-index:40;display:none;transform:translate(-50%,-100%);margin-top:-10px;background:var(--ink);color:var(--bg);border:0;border-radius:999px;min-height:40px;padding:0 14px;font:600 14px "Instrument Sans",sans-serif;cursor:pointer;box-shadow:0 4px 14px rgb(0 0 0/.2)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .25s;z-index:50;max-width:calc(100% - 32px)}
+#toast.show{opacity:1}
+.hint{font-size:14px;color:var(--soft);margin-top:14px}
+footer{font-size:14px;color:var(--soft)}
+@media(max-width:640px){body{font-size:17px}.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.strip div:nth-child(3){border-left:0}.three{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:minmax(0,1fr) auto}.row .trk{grid-column:1/-1;grid-row:2}.stack3{grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,.8fr);gap:8px}.lyr div{font-size:13px;padding:8px 4px}}
+@media(prefers-reduced-motion:reduce){.fill,.facade .c{transition:none}}
+h1,h2,.dek,blockquote p,.strip b,.stat b,.calc output{font-family:"Cormorant Garamond",Georgia,serif;letter-spacing:-.015em}
+h1{font-weight:300;font-size:clamp(52px,8.4vw,104px)}h2{font-weight:400;font-size:clamp(34px,4.6vw,52px)}.dek{font-style:italic;font-size:clamp(22px,2.6vw,30px)}blockquote p{font-weight:500;font-size:clamp(26px,3.2vw,34px)}.strip b,.stat b{font-weight:500}.calc output{font-weight:400}.lead::first-letter{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+
+@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-300-normal.woff2) format("woff2");font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}@font-face{font-family:"Cormorant Garamond";src:url(../fonts/cormorant-500-normal.woff2) format("woff2");font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:"Antonio";src:url(../fonts/antonio.woff2) format("woff2");font-weight:100 700;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}@font-face{font-family:"Instrument Sans";src:url(../fonts/instrument-sans-italic.woff2) format("woff2");font-weight:400 700;font-style:italic;font-display:swap}
+figure.img{margin:34px 0}figure.img img{display:block;width:100%;height:auto;border-radius:6px}
+main ul{padding-left:1.2em;margin:0 0 1.2em}main li{margin:.45em 0}
+.meta .date{color:var(--soft)}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<a id="home" href="../essays.html" style="position:absolute;top:14px;left:max(5vw,16px);z-index:5;font:400 15px 'Instrument Sans',sans-serif;text-decoration:none;color:var(--ink)">← Essays</a>
+
+<header class="band stone" id="top" style="padding-top:64px">
+  <div class="in">
+    <h1>Why This Work Still Matters</h1>
+    <p class="dek">Money is critical. Money is broken. Now more than ever, money is fixable.</p>
+    <div class="meta">
+      <span>By <b><a href="https://x.com/DanteReminick">Dante Reminick</a></b></span>
+      <span class="date">Dec 13, 2026</span>
+      <span id="rt">10 min read</span>
+      <a class="btn" id="shareTop" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+      <button class="btn ghost" data-copy="">Copy link</button>
+    </div>
+  </div>
+</header>
+
+<main class="band">
+<article>
+<p class="lead">Today, most of the world dismisses the business of improving money. It’s boring. It’s unsexy.</p>
+<p>The world is more concerned with shinier things. AI is developing faster than any technology in history; time feels compressed, with decades of progress happening in the span of a few weeks.</p>
+<p>AI is exciting. AI is sexy. AI is where the big bucks are being made. Everyone knows founders who have pivoted into AI or have left the industry to join a big AI lab. Some of my smartest friends are telling me to abandon fintech and go all in on AI. For the entire tech universe, AI is the ultimate temptress and fintech is the ugly stepchild.</p>
+<p>So why am I still here? Why haven’t I listened to my friends? Why do I stay in New York when the gold rush is happening in California? Why does this work still matter?</p>
+<p>The short answer: Money is critical. Money is broken. Now more than ever, money is fixable.</p>
+</article>
+
+<article>
+<h2 id="money-is-critical-universal">Money is Critical &amp; Universal <button class="anch" data-copy="money-is-critical-universal" aria-label="Copy link to section">#</button></h2>
+<p>Most people do not think about how critical a monetary system or the tools around it are until it stops working.</p>
+<p>In 1948, three years after the end of World War II, West Germany’s money was worthless. Shopkeepers hid their goods rather than sell them for Reichsmarks nobody trusted. People bartered, paid in cigarettes, and stole food to survive. A country that had built some of the most advanced industry in the world was so starved (both in spirit and food) that factory output sagged.</p>
+<p>Then, on June 20, 1948, West Germany replaced its broken currency with the Deutsche Mark. To earn back trust, it also fixed the underlying problems. With far too much money chasing too few goods, the government shrank the supply: 100 old marks in savings became just 6.50 new ones. A new central bank took sole control of printing money. And price controls that had forced shopkeepers to sell at a loss were lifted.</p>
+<p>Almost overnight, shopkeepers stopped hoarding and the shelves filled. Within two years, wages were rising, food prices were falling, and Germans were eating again. The factories, people, and resources were the same as before, but the money improved, and with it, the well-being of the population.</p>
+<p>Innovation in money also drives socioeconomic progress. When economists from MIT and Georgetown studied M-Pesa, Kenya’s mobile money system, they found it lifted 194,000 households out of poverty in a span of six years. As the researchers put it: “Although mobile phone use correlates well with economic development, mobile money causes it.” When access to money expands, society quickly benefits - it’s happened time and time again throughout history.</p>
+<p>Money impacts everyone, everywhere. By contrast, Silicon Valley, the AI factory of the West, is a sci-fi echo chamber. It leverages the world’s most elite talent to make top-of-the-line products for other elites based upon self-contained, consensus-driven views. This culture has enabled AI to develop rapidly within a concentrated geographic area, but as Silicon Valley AI-native optimists found out when they went home for Thanksgiving dinner, the majority of the world still lives outside of this bubble.</p>
+<p>Money has no such bubble. Every demographic on earth interacts with money in some form. You may stuff bills under your mattress or pay for goods with your harvest, but everyone uses money in one way or another on a daily basis. Which means the work of fixing money is, at its core, the work of helping people. That is why we do it - we’re in this business to help people. I recognize that it sounds cliché, but it’s true. And I’m not talking about helping just the tech bros or the finance LPs. I’m talking about real people. Your mom, your dad, the farmer who plants your spinach, and the mechanic who fixes your car.</p>
+<p>As I outlined in my last essay, <a href="role-of-the-bank.html">The Role of a Bank</a>, human society (or a society of AI agents) cannot exist without the means of storing, transferring, and leveraging value. Money has always evolved to keep up with the world around it. For example, when trade outgrew barter, we minted coins. When commerce outgrew the adjacent kingdom, we invented paper money and bills of exchange. Today, money is lagging behind the speed of trade and technology.</p>
+</article>
+
+<article>
+<h2 id="money-is-broken">Money is Broken <button class="anch" data-copy="money-is-broken" aria-label="Copy link to section">#</button></h2>
+<p>In New York, working in “finance” conjures a very specific image. The vests, the Ivy League diplomas, the Patrick Bateman ambition, the membership-only clubs. There is a slick finance subculture in this city that earns big bucks turning a big pile of money into an even bigger pile of money by betting on how their big finance friends will think in the future.</p>
+<p>That’s not me. I have no finance degree, and I do not own a vest. I haven’t worked on Wall Street, nor do I have a family office to invest from.</p>
+<p>The first business I started was a charity. I raised money from donors in the U.S. and sent it to East Africa to fund sustainable microbusinesses. After funding thousands of such microbusiness opportunities, I learned two primary lessons:</p>
+<p>First, I learned the global financial system is severely sclerotic. I saw my remittances disappear into a murky payment limbo, banks charge arbitrary and unnecessarily high fees, and accessing funds in emerging markets take days. I assumed that sending money on the internet would be like sending an email – deliverable instantly, anytime, to anyone, regardless of their ISP, email provider, geography, etc. The opposite is true for money. Financial services are too frequently an adversary rather than a partner for your money.</p>
+<p>Second, I learned what societies look like when their money rails and financial stack are corrupted, archaic, and/or inaccessible. I saw families and communities impoverished by the inability to earn, store, move, and leverage their money. I saw banks fail, sovereigns default, and currencies completely devalue.</p>
+<p>Money is the bloodstream of society, and when an artery gets blocked, surgeons don’t try to scrape the old one clean. They perform a bypass: they build a new path and route blood around the blockage. Wise did the same thing for money. Normally, sending money abroad through a bank means routing it through a chain of correspondent banks, which can make the transfer take two days to a week. Instead of replacing the correspondent banking system, Wise built a bypass around it. It opened local accounts in countries around the world, so when you send dollars to Sri Lanka, you pay Wise’s account in the U.S., and Wise pays your recipient from its account in Sri Lanka. The money never has to fight its way through the blockage. Today, most Wise transfers arrive in under 20 seconds.</p>
+<p>For Wise’s customers, the problem is solved. For everyone else, it isn’t. Money is full of clogged arteries like this one, and most of them haven’t even been fixed.</p>
+</article>
+
+<article>
+<h2 id="the-limits-of-ai-in-fintech">The limits of AI in fintech <button class="anch" data-copy="the-limits-of-ai-in-fintech" aria-label="Copy link to section">#</button></h2>
+<p>Today, the reflexive response to any broken system is to assume that AI will fix it. I sympathize with that assumption. Like many of my peers, I believe that the singularity is upon us, superintelligence is finally here, and the world will radically change as a result. <b>But, unlike other areas of life, the rise of superintelligence cannot inherently fix the issues derived from broken money.</b> Think about the hardest part of building a “vibe coded” product. It’s usually setting up a bank account, enabling billing, paying expenses, and just about any other activity that involves interacting with the current financial system. OpenAI and Anthropic are incredible companies, but they are not going to rebuild the core primitives of the global financial system.</p>
+<p>Sure, we will use their technology to create agents that interact with money in new ways, build out highly trained models to gain deeper insights into new opportunities, and radically improve the efficiency of financial services. But will better models improve the settlement times of international transactions? Will they be the ones to extend credit to emerging markets? Will superintelligence convince regulators to issue more bank charters? Most likely, the answer is no. ASI can solve the Riemann hypothesis, but it cannot convince every GSIB to suddenly adopt stablecoins.</p>
+<p>This is because, contrary to popular belief, money is not just bits and bytes. It’s a complex system that spans fragmented regulatory structures, sovereign interests, capital requirements, corporate mandates, and, in some cases, physical goods. This complexity creates structural difficulty. Most private financial technology does not fix any foundational issues but rather adds a hodgepodge of cosmetic applications on top of existing infrastructure - hence the fintech cliché “Lipstick on a Pig”.</p>
+<p>How many fintechs claim to revolutionize payroll, bookkeeping, AR/AP, payments, ecommerce, and banking? But when you look at the fine print, nearly all rest on the same core financial primitives that inhibit their ability to deliver truly great products - even with crazy fast AI. So while each individual financial services task may appear easier, the aggregate effort of the system remains unchanged.</p>
+<p>This lackluster innovation is partly because core financial institutions are among the highest-margin, lowest-churn, most defensible businesses around. But deliberate lethargy has hypnotized the industry into accepting substandard products and services.</p>
+<p>Ask your average small business if they like QuickBooks. Ask your mom if she likes using Zelle. Ask your neighbor if they like using the Chase app. You won’t hear the emphatic praise people give Claude, see the cult-like following of the iPhone, or watch them spread by emphatic word of mouth like the latest children’s toy.</p>
+</article>
+
+<article>
+<h2 id="money-is-fixable-and-it-s-up-to-us-to-do">Money is Fixable, and It’s Up to Us to Do It. <button class="anch" data-copy="money-is-fixable-and-it-s-up-to-us-to-do" aria-label="Copy link to section">#</button></h2>
+<p>The discrepancy between where money is and where money needs to be is the opportunity. Luckily, we reside in the perfect storm whose winds will blow us to salvation.</p>
+<p>AI allows money companies to build new products faster than ever, stablecoins allow money companies to blitzscale globally without massive capital or distribution requirements, and regulation around the world is shifting to empower modern money companies.</p>
+<p>Here are a few examples of how these tailwinds are impacting the business of money:</p>
+<p>1. From 2011 through 2024, the OCC approved just 25 new bank charters. Then it approved 21 in the 20 months to August 2026, going to firms like <a href="https://x.com/Ereborbank" target="_blank" rel="noopener">@Ereborbank</a>, <a href="https://x.com/Circle" target="_blank" rel="noopener">@Circle</a>, <a href="https://x.com/Ripple" target="_blank" rel="noopener">@Ripple</a>, <a href="https://x.com/stablecoin" target="_blank" rel="noopener">@stablecoin</a>, <a href="https://x.com/revolut" target="_blank" rel="noopener">@revolut</a> and <a href="https://x.com/Nubank" target="_blank" rel="noopener">@Nubank</a>. Another 34 applications filed since the start of 2025 remain pending.</p>
+<p>2. Rules for digital money arrived almost everywhere all at once. The US passed GENIUS, which takes effect January 18, 2027. The EU’s MiCA has licensed 21 stablecoin issuers and more than 270 crypto service providers. Hong Kong issued its first stablecoin licenses in April, and Brazil now requires every crypto provider to hold a central bank license.</p>
+<p>3. Stablecoins are increasingly used to pay, not just to trade. Payments hit $482B in the first nine months of 2026, up 45%, and the number of payments rose 71%. Retail stablecoin card spending more than doubled in a year, mostly on everyday purchases under $100.</p>
+<p>4. <a href="https://x.com/PayPal" target="_blank" rel="noopener">@PayPal</a> took nine years, plus eBay’s marketplace, to reach 190 countries. Even then, most users could only <i>send</i> money, and in 2010 those 190 markets ran on just 25 currencies. Today, a stablecoin company can hold and move dollars in almost every country in a few months.</p>
+<p>5. Companies like <a href="https://x.com/Stripe" target="_blank" rel="noopener">@Stripe</a>, <a href="https://x.com/Naturalpay" target="_blank" rel="noopener">@Naturalpay</a>, <a href="https://x.com/Raincards" target="_blank" rel="noopener">@Raincards</a>, and others are building out the infrastructure to enable AI agents to perform basic financial actions like paying bills, collecting revenue, and managing treasuries. Most of this innovation has become production-ready in the last few months.</p>
+<p>These tailwinds make it easier to create value in money. History says they also make it easier to capture value.</p>
+<p>People often compare the AI boom to the Gilded Age railroad boom. But if we are going to make this analogy, we should do so in a historically accurate way. During this time, railroad growth was fueled by such intense investment that railroad stocks made up about 60% of the entire U.S. stock market. (Sound familiar?</p>
+<p>Within a few decades, much of the industry had gone through bankruptcy and had been reorganized by Wall Street bankers for pennies on the dollar.</p>
+<p>Most of the long-term value accrual from railroads went to the oil companies, especially Standard Oil. John D. Rockefeller and his disciples built the most valuable company in the world by using modern technological rails (pun intended) to radically improve their supply chain and distribution. Stablecoin and AI companies are racing to lay the tracks, but the money companies that leverage them best will capture most of the value.</p>
+</article>
+
+<article>
+<h2 id="stay-the-course">Stay the Course <button class="anch" data-copy="stay-the-course" aria-label="Copy link to section">#</button></h2>
+<p>When I think about where to focus my energy, I keep coming back to the same test: How broken is the thing you are trying to fix?</p>
+<p>AI scheduling apps, AI storefronts, AI baristas, and the next AI coding agent are all attractive pursuits, and some of them will make their founders very rich. But your calendar was never the thing keeping you up at night.</p>
+<p>By contrast, most people’s everyday relationship with money is stressful, and that’s because the relationship is fundamentally broken. A more efficient, accessible, and autonomous money product decides whether a family in Buenos Aires can save, whether a small business in Ohio makes payroll, and whether your dad can retire.</p>
+<p>Jeff Bezos has a famous idea that instead of asking what will change, we should be asking what <b>will not change</b> in the next 10 years and build generational companies around these ideas.</p>
+<p>In our case, society’s need to earn, store, send, receive, and leverage money will never change. The form factor, rails, and parties involved in those processes may change, but the underlying fundamentals are permanent.</p>
+<p>So, for those who are still in fintech: Stay here! Innovation in money, more than most other industries, requires specialized knowledge and commitment to long-term compounding. Money is critical, money is broken, and money can be improved. Most top builders never get a real shot at rebuilding a core primitive of civilization.</p>
+<p>Someone has to do it. Why not me, and why not you?</p>
+</article>
+
+<article>
+<div class="end">
+ <p>If this made you think, pass it on.</p>
+ <div class="acts">
+  <a class="btn" id="shareEnd" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8zM17.8 20h1.7L6.3 3.9H4.5z"/></svg>Post on X</a>
+  <button class="btn ghost" data-copy="">Copy link</button>
+  <a class="btn ghost" href="https://x.com/intent/follow?screen_name=DanteReminick" target="_blank" rel="noopener">Follow @DanteReminick</a>
+ </div>
+ <p class="hint">Tip: select any sentence in the essay to post it on X.</p>
+</div>
+</article>
+</main>
+<footer class="band stone"><div class="in">Why This Work Still Matters · <a href="../index.html">Dante Reminick</a> · <a href="https://x.com/DanteReminick">@DanteReminick</a></div></footer>
+<button id="sel" type="button">Post on X</button>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const SHARE_URL='https://dantereminick.com/essays/why-this-work-still-matters';
+const HANDLE='DanteReminick';
+const base=()=>SHARE_URL||location.href.split('#')[0];
+const link=h=>base()+(h?'#'+h:'');
+const intent=(t,h)=>'https://x.com/intent/post?text='+encodeURIComponent(t)+'&url='+encodeURIComponent(link(h))+'&via='+HANDLE;
+const toast=m=>{const t=document.getElementById('toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2200)};
+
+const main="Why This Work Still Matters, by Dante Reminick";
+document.getElementById('shareTop').href=intent(main);
+document.getElementById('shareEnd').href=intent(main);
+for(const b of document.querySelectorAll('blockquote')){const sec=b.closest('[id]')?.id||'';b.querySelector('.tw').href=intent('"'+b.querySelector('p').textContent.trim()+'"',sec==='pillars'?'pillars':'')}
+
+for(const b of document.querySelectorAll('[data-copy]'))b.addEventListener('click',async e=>{e.preventDefault();const u=link(b.dataset.copy);try{await navigator.clipboard.writeText(u);toast('Link copied')}catch(err){toast(u)}});
+
+const words=document.querySelector('main').textContent.trim().split(/\s+/).length;
+document.getElementById('rt').textContent=Math.max(1,Math.round(words/230))+' min read';
+
+const bar=document.getElementById('bar');
+const onScroll=()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100||0)+'%'};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+const ev=[[-8000,'Farming surplus in the Levant','Surplus','Surplus'],[-3000,'Temples take grain deposits','c. 3000 BC','Grain'],[-1754,'Code of Hammurabi sets interest','c. 1754 BC','Hammurabi'],[-600,'Lydian stater, the first standard coin','c. 600 BC','Coins'],[1150,'Genoese bill of exchange','1100s','Bills of exchange'],[1728,'Line of credit, Royal Bank of Scotland','1728',''],[1791,'Bank of the United States','1791',''],[1850,'Telegraph wires money','1800s',''],[1958,'Credit cards mailed to Fresno','1958',''],[1973,'SWIFT network','1973',''],[2025,'Instant payments and regulated stablecoins','2016–25','']];
+if(document.getElementById('legs'))document.getElementById('legs').innerHTML=ev.map(e=>'<li class="'+(e[0]>=1700?'r':'')+'"><b>'+(e[0]<0?e[2]:e[2])+'</b><span>'+e[1]+'</span></li>').join('');
+const tl=document.querySelector('#tl svg');
+const drawTL=()=>{const W=tl.clientWidth,H=tl.clientHeight,m=8,y=H*.52,nar=W<520;const X=v=>m+(v+8000)/10026*(W-2*m);
+ let s='<rect x="'+m+'" y="'+(y-2)+'" width="'+(W-2*m)+'" height="4" fill="var(--ink)"/>';
+ const tk=nar?[-8000,-4000,1]:[-8000,-6000,-4000,-2000,1];
+ for(const t of tk)s+='<text x="'+X(t)+'" y="'+(H-6)+'" text-anchor="'+(t===-8000?'start':'middle')+'" style="fill:var(--soft)">'+(t===1?'1 CE':(-t)+' BC')+'</text>';
+ s+='<text x="'+(W-m)+'" y="'+(H-6)+'" text-anchor="end" style="fill:var(--soft)">Today</text>';
+ const x0=X(1700);s+='<path d="M'+x0+' '+(y-26)+'V'+(y-34)+'H'+(W-m)+'V'+(y-26)+'" fill="none" stroke="var(--brick)" stroke-width="2"/>';
+ s+='<text class="hot" x="'+(W-m)+'" y="'+(y-44)+'" text-anchor="end">'+(nar?'6 of 11 leaps: last 300 yrs':'6 of 11 leaps in the last 300 years')+'</text>';
+ const lab=[[0,-1,'start'],[1,1,'middle'],[2,-2,'middle'],[3,1,'middle'],[4,-1,'end']];
+ for(const [i,row,an] of lab){const x=X(ev[i][0]);const ty=row<0?y+row*44+ (row===-2?0:22):y+34;const yy=row===-1?y-22:row===-2?y-66:y+32;
+  if(row===-2&&nar)continue;
+  s+='<line x1="'+x+'" x2="'+x+'" y1="'+y+'" y2="'+(row<0?yy+6:yy-16)+'" stroke="var(--line)" stroke-width="1.5"/>';
+  s+='<text x="'+(an==='end'?x+6:an==='start'?x-6:x)+'" y="'+yy+'" text-anchor="'+an+'">'+(nar&&i===4?'Bills':ev[i][3])+'</text>'}
+ for(const e of ev){const hot=e[0]>=1700;s+='<circle cx="'+X(e[0])+'" cy="'+y+'" r="'+(hot?6:8)+'" fill="'+(hot?'var(--brick)':'var(--ink)')+'" stroke="var(--stone)" stroke-width="2.5"/>'}
+ tl.innerHTML=s};
+if(tl){const roTL=new ResizeObserver(drawTL);roTL.observe(tl);}
+
+const rows=(id,data,max,hot)=>{if(!document.getElementById(id))return;document.getElementById(id).innerHTML=data.map((d,i)=>'<div class="row'+(hot(i)?' r':'')+'"><span>'+d[0]+'</span><div class="trk"><div class="fill" style="--w:'+Math.max(.6,d[1]/max*100)+'%"></div></div><b>'+d[2]+'</b></div>').join('')};
+rows('usbanks',[['1789',3,'3'],['1800',30,'~30'],['1840',834,'834']],834,i=>i===2);
+rows('gaps',[['Coins to bill of exchange',1800,'~1,800 yrs'],['To the telegraph',700,'~700 yrs'],['To SWIFT',100,'~100 yrs'],['To instant payments',50,'~50 yrs'],['New charter to millions of customers',1,'~1 yr']],1800,i=>i===4);
+rows('count',[['1984',14000,'14,000+'],['Today',4300,'<4,300']],14000,i=>i===1);
+
+const fac='<svg viewBox="0 0 360 250" role="presentation"><polygon class="stone2" points="20,62 180,8 340,62"/><rect class="stone2" x="12" y="62" width="336" height="18"/>'+[0,1,2].map(i=>{const x=52+i*104;return '<g><rect class="stone2" x="'+(x-8)+'" y="80" width="68" height="10"/><rect class="c" data-p="'+i+'" x="'+x+'" y="90" width="52" height="118"/>'+[1,2,3].map(k=>'<rect x="'+(x+k*13-1)+'" y="94" width="2" height="110" fill="var(--bg)" opacity=".35"/>').join('')+'<rect class="stone2" x="'+(x-8)+'" y="208" width="68" height="8"/></g>'}).join('')+'<rect class="stone2" x="12" y="216" width="336" height="10"/><rect class="stone2" x="0" y="226" width="360" height="12"/></svg>';
+for(const f of document.querySelectorAll('.facade'))f.innerHTML=fac;
+const setP=p=>{for(const el of document.querySelectorAll('.facade .c,.plab span,#pchip span'))el.classList.toggle('on',+el.dataset.p===p)};
+const heads=[...document.querySelectorAll('h3[data-p]')];
+const chip=document.getElementById('pchip'),pil=document.getElementById('pillars');
+const pickP=()=>{let p=-1;for(const h of heads)if(h.getBoundingClientRect().top<innerHeight*.45)p=+h.dataset.p;const r=pil?pil.getBoundingClientRect():{top:0,bottom:0};if(chip)chip.style.visibility=r.top<innerHeight*.5&&r.bottom>120?'visible':'hidden';setP(p)};
+addEventListener('scroll',pickP,{passive:true});pickP();
+
+const amt=document.getElementById('amt');
+const calc=()=>{const v=Math.round(100*Math.pow(1000,amt.value/100)/100)*100;const f=v*.06;document.getElementById('amtv').textContent='$'+v.toLocaleString('en-US');document.getElementById('feeo').textContent='$'+Math.round(f).toLocaleString('en-US')};
+if(amt){amt.addEventListener('input',calc);calc();}
+
+const sel=document.getElementById('sel');let selText='';
+const hideSel=()=>{sel.style.display='none'};
+document.addEventListener('selectionchange',()=>{const s=getSelection();const t=s?s.toString().trim():'';if(!t||t.length<12||!s.rangeCount){hideSel();return}const n=s.anchorNode&&(s.anchorNode.nodeType===1?s.anchorNode:s.anchorNode.parentElement);if(!n||!n.closest('main article')){hideSel();return}const r=s.getRangeAt(0).getBoundingClientRect();selText=t.length>230?t.slice(0,227)+'…':t;sel.style.left=Math.min(Math.max(r.left+r.width/2+scrollX,70),document.documentElement.clientWidth-70)+'px';sel.style.top=(r.top+scrollY)+'px';sel.style.display='block'});
+sel.addEventListener('mousedown',e=>e.preventDefault());
+sel.addEventListener('click',()=>{const a=document.createElement('a');a.href=intent('"'+selText+'"');a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();a.remove();hideSel()});
+
+const goHash=()=>{const h=location.hash.slice(1);if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}};
+addEventListener('hashchange',goHash);
+}
+</script>
+</body>
+</html>
